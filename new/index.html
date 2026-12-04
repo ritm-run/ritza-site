@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Рица — что нового</title>
-<meta name="description" content="Полный список нового и исправлений в Рице 0.30.">
+<meta name="description" content="Полный список нового и исправлений в Рице 0.31.">
 <meta property="og:title" content="Рица — что нового">
-<meta property="og:description" content="Полный список нового и исправлений в Рице 0.30.">
+<meta property="og:description" content="Полный список нового и исправлений в Рице 0.31.">
 <meta property="og:image" content="https://ritza.app/img/chase.webp">
 <link rel="icon" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/icon-192.png">
@@ -106,17 +106,120 @@ bdi { unicode-bidi: isolate; }
 <main class="wrap release-wrap" id="top">
 <!-- New releases are prepended in i18n.json; earlier releases remain below them. -->
 <section id="ru" lang="ru" dir="ltr" data-release-language>
+<article class="release" aria-labelledby="ru-0-31-title">
+<p class="release-meta"><bdi dir="ltr">0.31-beta</bdi> · <time datetime="2026-11-27">27 ноября 2026</time></p>
+<h1 id="ru-0-31-title">Рица 0.31 — что нового</h1>
+<p class="release-intro">Рица 0.31: на часах — новый «Старт» с большими карточками, тень, охота, дорожка, интервалы и новая плитка шагов; «Сегодня» на одном экране; один стиль значков и более чистая линия GPS на остановках. Здесь весь список нового, улучшений и исправлений.</p>
+<nav class="release-contents" aria-label="Разделы выпуска">
+<a href="#ru-0-31-new">Новое</a>
+<a href="#ru-0-31-improved">Улучшено</a>
+<a href="#ru-0-31-fixes">Исправлено</a>
+</nav>
+<section class="release-category" aria-labelledby="ru-0-31-new"><h2 id="ru-0-31-new">Новое</h2>
+<h3>Часы</h3>
+<ul>
+<li data-note="N01">«Старт» на часах — список больших карточек без кнопки «Старт»: нажимаем на карточку, и начинается отсчёт 3-2-1. Последний выбор — сверху, ниже — шаги, связь с телефоном и настройки.</li>
+<li data-note="N02">Бег с тенью на часах: выбираем последнюю прогулку или последнюю пробежку. На карточке — дистанция и средний темп; если такой тренировки ещё нет, карточка бледнее и подсказывает, какую тренировку записать.</li>
+<li data-note="N03">Охота на часах: выбираем Зайца или Волка, затем ходьбу или бег — и начинается отсчёт. Последний выбор подсвечен.</li>
+<li data-note="N04">Дорожка на часах: ходьба или бег в зале без GPS. Дистанция считается по шагам, доступ к местоположению не нужен.</li>
+<li data-note="N05">Новая страница интервалов на часах: текущий отрезок и его номер, крупно — сколько осталось, километры и пульс, следующий отрезок и кольцо с нашим мальчиком. Смена отрезка — вибрацией, без включения экрана; в конце часы сообщают, что интервалы выполнены.</li>
+<li data-note="N06">Тренировка, начатая на телефоне, показывается на часах в том же режиме: интервалы, дорожка, тень или охота, в том числе когда запись продолжают часы.</li>
+<li data-note="N07">Новая плитка шагов на часах: пройденные шаги крупно и голубым, сколько осталось или галочка у цели, километры, ккал и минуты, кольцо из голубого становится лаймовым. Мальчик шагает, пока мы смотрим, а у цели трижды подпрыгивает и поднимает руки.</li>
+</ul>
+<h3>Телефон</h3>
+<ul>
+<li data-note="N08">«Сегодня» помещается на один экран. Справа от колец всегда три строки — шаги, ходьба и бег, с галочкой, когда цель выполнена. Серия теперь в одном ряду с дистанцией, калориями и движением. Верх экрана не меняет высоту, и ниже ничего не прыгает.</li>
+<li data-note="N09">Если найдены часы, «Сегодня» предлагает установить на них Рицу. Если карточку закрыть, подсказка покажет, где это найти потом: аватар → «Часы и пульс» → «Установи Рицу на часы».</li>
+<li data-note="N10">Нажатие на плашку соперника у края карты показывает нас обоих на 3 секунды, потом карта возвращается к нам.</li>
+<li data-note="N11">Стикер для историй Instagram с фоном: фирменный фон Рицы, фото из галереи или снимок с камеры. Стикер сразу открывается в редакторе историй.</li>
+<li data-note="N12">Новый телефон: после выбора языка Рица спрашивает «Был телефон с Рицей?», сама находит самую свежую копию на Google Диске и возвращает историю одним касанием. Начинаем впервые — «Начать с чистого листа».</li>
+<li data-note="N13">«Часы и пульс»: выбираем часы, браслет или нагрудный ремень — у каждого своя картинка и подсказка по модели. Рица сначала проверяет уже подключённый датчик, потом ищет рядом; наушники, колонки и машины не предлагаются.</li>
+</ul>
+<h3>Голоса</h3>
+<ul>
+<li data-note="N14">Предупреждение о высоком пульсе теперь с числом: после фразы персонажа рассказчик называет текущий пульс.</li>
+<li data-note="N15">В охоте Заяц и Волк говорят, когда мы перешли с шага на бег, — как раньше говорили о переходе на шаг.</li>
+</ul>
+</section>
+<section class="release-category" aria-labelledby="ru-0-31-improved"><h2 id="ru-0-31-improved">Улучшено</h2>
+<h3>Часы</h3>
+<ul>
+<li data-note="I01">Время тренировки на часах идёт сразу после 3-2-1, секунда за секундой, без долгой остановки на 0:00. В паузе и автопаузе время стоит, а после продолжения идёт дальше.</li>
+<li data-note="I02">На часах кнопка «Назад» и свайп вправо возвращают на шаг назад на каждом экране выбора; «Назад» во время отсчёта отменяет старт.</li>
+<li data-note="I03">На карточках «Старта» часов мальчик несколько секунд двигается, пока мы смотрим на экран, а потом замирает.</li>
+<li data-note="I13">На часах мальчик идёт или бежит по кольцу километров, тень — по тому же кольцу, а Заяц и Волк — по дуге погони, пока мы смотрим на экран.</li>
+</ul>
+<h3>Тренировка и карта</h3>
+<ul>
+<li data-note="I04">Наша метка стоит точно в центре видимой карты во всех режимах тренировки, в 2D и 3D; раньше она была заметно ниже.</li>
+<li data-note="I05">Плашка соперника стоит у самого края карты и обходит кнопки и индикаторы, не закрывая их; стрелка показывает, где соперник на самом деле, и в версии на иврите тоже.</li>
+<li data-note="I06">Когда панель тренировки свёрнута, текущий интервал и оставшееся время видны над картой.</li>
+<li data-note="I07">На дорожке разминка и заминка называются своими именами, а следующий отрезок показывает свои настоящие значения; если скорости не заданы — только длительность.</li>
+<li data-note="I08">В охоте индикатор морковок показывает, что сейчас в корзинке, — это и уйдёт в кладовую на финише. Итог на часах показывает кладовую отдельно.</li>
+<li data-note="I09">Охота называется по роли — Заяц или Волк — в «Истории», в итоге и на часах.</li>
+<li data-note="I10">В роли Волка, пока GPS ещё не нашёл нас, на карте видна наша метка волка, а не пустое место.</li>
+<li data-note="I11">С TalkBack плашка соперника и название тренировки — кнопки с понятными подписями.</li>
+<li data-note="I14">Карта поворачивается за 1–2 секунды на углу и сразу — при развороте; на прямой стоит спокойно.</li>
+<li data-note="I15">Мальчик на велосипеде на карте теперь такого же роста, как идущий мальчик.</li>
+</ul>
+<h3>Облик</h3>
+<ul>
+<li data-note="I12">Один стиль значков для всех цифр: пламя — калории, молния — серия, зелёный маршрут — километры, оранжевый секундомер — минуты, голубые следы — шаги. Так везде: «Сегодня», тренировка и итоги, карточки и стикеры, виджеты, уведомление о шагах и часы.</li>
+<li data-note="I16">«Сегодня» открывается быстрее: первые цифры дня видны сразу, а шаги досчитываются на глазах.</li>
+</ul>
+<h3>Голоса</h3>
+<ul>
+<li data-note="I17">Shira, рассказчица на иврите, звучит новым голосом: все её фразы перезаписаны.</li>
+<li data-note="I18">В охоте на иврите Заяц и Волк говорят о расстоянии в форме «мы», одинаково для всех.</li>
+</ul>
+</section>
+<section class="release-category" aria-labelledby="ru-0-31-fixes"><h2 id="ru-0-31-fixes">Исправлено</h2>
+<h3>Исправлено</h3>
+<ul>
+<li data-note="F01">Заход в магазин стирается с линии и маршрута, в том числе после ручной паузы у остановки и если «Продолжить» нажали уже на ходу.</li>
+<li data-note="F02">На остановках больше не рисуется завиток или петля, даже если GPS пропускает точки или молчит несколько секунд.</li>
+<li data-note="F03">Заход стирается и на телефонах, где GPS не сообщает направление движения: возвращение узнаём только по местам.</li>
+<li data-note="F04">На остановке больше нет несуществующей петли назад и лишних метров: участок, который по шагам был 121–125 м и считался как 136 м, теперь — 129 м.</li>
+<li data-note="F05">При плохом GPS мальчик идёт за нами без отставания и рывков: отставание примерно вдвое меньше (6 м вместо 12,6 м), самый большой рывок — 11 м вместо 28 м, линия больше не пунктирная.</li>
+<li data-note="F06">После паузы мальчик сразу появляется там, где начинается новый отрезок, а не стоит на месте и потом прыгает метров на 26.</li>
+<li data-note="F07">Линия и дистанция сходятся: посчитанные метры не больше линии, а при чистом GPS линия длиннее не более чем на 1 %.</li>
+<li data-note="F08">Пробежка туда и обратно через остановку считается по беговому шагу: 194–195 м из 198 м вместо 182 м.</li>
+<li data-note="F09">На прогулке линия и дистанция больше не обгоняют наши шаги и скорость.</li>
+<li data-note="F10">Когда снова трогаемся после остановки, линия не рвётся и около 8 м больше не теряются.</li>
+<li data-note="F11">Соперник сразу оказывается на своём настоящем пути — после включения экрана, возвращения в приложение или паузы, — а не скользит напрямик через кварталы.</li>
+<li data-note="F12">Соперник больше не прыгает при редком GPS и быстром темпе; отстающий соперник, дойдя до конца своего следа, идёт по нашему новому пути, а через паузу линия не рисуется.</li>
+<li data-note="F13">Пульс с часов доходит до телефона чаще: раньше длинные промежутки без свежего значения занимали больше пятой части одной прогулки.</li>
+<li data-note="F14">При выключенном экране часов пульс больше не перестаёт обновляться время от времени.</li>
+<li data-note="F15">Пауза проходит тихо на телефоне и часах: уведомление больше не обновляется снова и снова, а при автопаузе время на часах останавливается на том же числе, что и на телефоне.</li>
+<li data-note="F16">В тренировке, которую ведут часы, значок пульса на телефоне больше не пропадает на миг без значения.</li>
+<li data-note="F17">Часы показывают те же километры, ккал и минуты, что и «Сегодня», включая исправленную дистанцию дорожки.</li>
+<li data-note="F18">При крупном шрифте у четырёх ячеек ряда движения на «Сегодня» один размер подписей, а единицы — на своей строке.</li>
+<li data-note="F19">В итоге прогулки на часах подпись среднего пульса переносится, а не обрезается.</li>
+<li data-note="F20">В охоте на часах значок километров больше не касается волка.</li>
+<li data-note="F21">При выборе тени на часах дистанция и темп остаются вместе на одной строке.</li>
+<li data-note="F22">Карточки «Старта» на часах больше не пустеют, когда прокручиваются к краю экрана.</li>
+<li data-note="F23">При крупном шрифте на часах строки «Старта» растут, подписи переносятся целыми словами и не заходят на круглый край.</li>
+<li data-note="F24">Число отрыва от тени, его цвет и подпись всегда совпадают; в пределах полуметра минуса нет, и написано, что мы вровень с тенью.</li>
+<li data-note="F25">Удаление тренировок из Health Connect больше не застревает на записях шагов из старых версий.</li>
+<li data-note="F26">Автопауза без GPS, например в магазине: пока ходим, новая пауза не начинается, шаги на месте паузу не снимают, а медленный шаг снимает её за 5 секунд. На велосипеде тихий счётчик шагов больше не держит паузу.</li>
+<li data-note="F27">При подключении браслет сохраняется, только пока от него действительно идёт пульс.</li>
+<li data-note="F28">Пульс на часах не пропадает при коротких сбоях датчика и обновляется, пока мы смотрим на экран.</li>
+<li data-note="F29">При шрифте 200 % названия устройств в «Часах и пульсе» больше не обрезаются.</li>
+</ul>
+</section>
+<a class="back-top" href="#ru">К началу</a>
+</article>
 <article class="release" aria-labelledby="ru-0-30-title">
 <p class="release-meta"><bdi dir="ltr">0.30-beta</bdi> · <time datetime="2026-10-31">31 октября 2026</time></p>
-<h1 id="ru-0-30-title">Рица 0.30 — что нового</h1>
+<h2 id="ru-0-30-title">Рица 0.30 — что нового</h2>
 <p class="release-intro">После 0.22: Рица на часах, новый Старт, дорожка и велосипед, редактирование тренировок, общий счёт шагов и «Поделиться» с видео. Здесь весь список нового, улучшений и исправлений.</p>
 <nav class="release-contents" aria-label="Разделы выпуска">
 <a href="#ru-0-30-new">Новое</a>
 <a href="#ru-0-30-improved">Улучшено</a>
 <a href="#ru-0-30-fixes">Исправлено</a>
 </nav>
-<section class="release-category" aria-labelledby="ru-0-30-new"><h2 id="ru-0-30-new">Новое</h2>
-<h3>Часы</h3>
+<section class="release-category" aria-labelledby="ru-0-30-new"><h3 id="ru-0-30-new">Новое</h3>
+<h4>Часы</h4>
 <ul>
 <li data-note="N01">Рица на часах Wear OS: начинай ходьбу или бег с часов, записывай пульс и тренировку без телефона рядом.</li>
 <li data-note="N02">На часах можно выбрать Зайца или Волка. Тень выбранного круга приходит с телефона заранее — с ней можно стартовать без телефона.</li>
@@ -126,7 +229,7 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N26">Старт на часах не ждёт GPS: если сигнала нет, часы сообщают об этом, а дистанция считается по шагам.</li>
 <li data-note="N27">На часах есть экран «Данные о здоровье»: он объясняет, зачем нужны пульс и GPS, и ведёт к политике конфиденциальности на телефоне; при отказе в доступе часы подсказывают, что включить.</li>
 </ul>
-<h3>Старт и запись</h3>
+<h4>Старт и запись</h4>
 <ul>
 <li data-note="N06">Новый «Старт»: четыре плитки — Ходьба, Бег, Велосипед и Охота. Для ходьбы и бега рядом режимы Свободно, Интервалы, Тень и Дорожка.</li>
 <li data-note="N07">Интервалы настраиваются прямо на «Старте»: бег, ходьба, циклы, ходьба до и после; для дорожки — ещё и скорости отрезков.</li>
@@ -138,7 +241,7 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N28">Интервалы стали нагляднее: план показан крупными цифрами — минуты и км/ч либо время каждой фазы, «Изменить» открывает окно по центру страницы. Перед стартом — отсчёт 3, 5 или 10 секунд либо «Сигнал». Так же на дорожке и на улице.</li>
 <li data-note="N29">Маршрут и скорость велосипедной записи остаются в Рице и не передаются в Health Connect.</li>
 </ul>
-<h3>Тренировки и круги</h3>
+<h4>Тренировки и круги</h4>
 <ul>
 <li data-note="N13">Карандаш в итоге открывает «Изменить тренировку»: вид занятия, обрезка, файл GPX и удаление собраны вместе.</li>
 <li data-note="N14">Обрезай начало или конец записанной тренировки по карте и полосе скорости; до сохранения видны новые границы и итоговые числа.</li>
@@ -146,7 +249,7 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N16">Круги находятся сами по возвращению к месту старта после двух и более полных кругов. В итоге — столбики кругов и километров; нажми на столбик, чтобы увидеть время, «с … по …» и темп.</li>
 <li data-note="N17">«Уточнить круг»: если несколько проходов согласованно отличаются от нарисованной линии, можно сравнить линии и обновить сохранённый круг. Записанные GPS-метры тренировки не меняются.</li>
 </ul>
-<h3>Часы и пульс</h3>
+<h4>Часы и пульс</h4>
 <ul>
 <li data-note="N18">«Что у тебя на руке?» — часы, браслет, ремень на груди или только телефон. Сначала ищем устройство, затем подсказываем по марке, что включить; для Wear OS есть установка Рицы на часы.</li>
 <li data-note="N19">Если устройство подключено, а пульс не приходит, отдельная подсказка объяснит, что проверить. Можно продолжить без пульса.</li>
@@ -154,41 +257,41 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N31">Помощь по марке телефона: в первой настройке и в «Я → Функции и доступ» рядом со строками про батарею, автозапуск, уведомления, местоположение и доступ к активности есть кнопка «Как включить на …». Рица сама узнаёт марку телефона и показывает нарисованные шаги по порядку на языке приложения; шаги доступны и без сети.</li>
 <li data-note="N35">Приложение часов на телефоне: если телефон усыпил приложение часов и шаги с часов пришли с опозданием, Рица скажет об этом на «Сегодня» и покажет шаги для твоей марки телефона — батарея без ограничений и автозапуск.</li>
 </ul>
-<h3>Прогресс и итоги</h3>
+<h4>Прогресс и итоги</h4>
 <ul>
 <li data-note="N20">Карточка «Бег с учётом возраста» в итоге, рекордах и картинке для отправки: ориентир для дорожных 5 и 10 км по году рождения и полу. Это сравнение с беговым эталоном, а не процент людей позади.</li>
 <li data-note="N21">«Главный трофей года» выбирается по уровню медали и личной трудности достижения — с пояснением, чем оно выделяется именно для тебя.</li>
 <li data-note="N22">«Твоя неделя» — компактная строка на «Сегодня», которая уходит после двух открытий или закрытия. В «Истории» неделя и год рядом, непросмотренный итог выделен.</li>
 </ul>
-<h3>Поделиться</h3>
+<h4>Поделиться</h4>
 <ul>
 <li data-note="N23">На картинках и видео можно скрыть начало и конец пути отдельно: по умолчанию по 200 м. У тренировки по кругу скрываются подход и путь домой, сам круг остаётся целым; оригинал и GPX не меняются.</li>
 <li data-note="N24">Три прозрачные наклейки для историй: маршрут с числами, только числа или только маршрут.</li>
 <li data-note="N32">«Поделиться» стало галереей готовых вариантов: карточка, наклейка и видео на одной странице; получатели — одним рядом приложений, без лишних экранов выбора.</li>
 <li data-note="N33">Видео на 12 секунд для отправки: облёт маршрута в 3D над картой с домами, повтор в 2D, только маршрут в 3D и в 2D, а также видео на твоём фото. Маршрут окрашен по темпу, фигурка бежит, числа растут, в конце — итог.</li>
 </ul>
-<h3>Карта и персонажи</h3>
+<h4>Карта и персонажи</h4>
 <ul>
 <li data-note="N34">Персонажи поворачиваются по направлению пути — к тебе, от тебя и боком — на карте и в видео: мальчик, велосипедист, Заяц, Волк и тень. Одежда мальчика при поворотах не меняется.</li>
 </ul>
-<h3>Охота и кладовая</h3>
+<h4>Охота и кладовая</h4>
 <ul>
 <li data-note="N25">Морковки и снаряжение доступны рядом с настройками охоты. Кладовая теперь с историей: добыча, покупки, находки и остаток; из записи охоты можно открыть её итог.</li>
 </ul>
-<h3>Правила и приватность</h3>
+<h4>Правила и приватность</h4>
 <ul>
 <li data-note="N36">Правила и Политика конфиденциальности 3.0 (1 ноября 2026): Рица описана как игровое и развлекательное приложение, назван поставщик — Пётр Корсунский, частный разработчик из Израиля, — и действует право Израиля, с разделами для ЕС, Великобритании и США.</li>
 <li data-note="N37">Согласие и уведомление: под «Дальше» на первом экране — строка о том, что, продолжая, ты подтверждаешь, что тебе есть 13 лет, и принимаешь Правила и Политику конфиденциальности. Рица запоминает принятую версию, а «Сегодня» сообщает, когда они меняются.</li>
 <li data-note="N38">«Я» → «Приватность» → «Удалить все данные Рицы»: после подтверждения и с возможностью сначала сохранить копию удаляет данные Рицы на телефоне и часах и записи, которые сделала Рица в Health Connect. Копии на Google Диске и то, что уже отправлено, остаются у тебя.</li>
 </ul>
-<h3>Маршрут к цели</h3>
+<h4>Маршрут к цели</h4>
 <ul>
 <li data-note="N39">Безопасность плана: «Цель» никогда не планирует потерю быстрее 1 кг в неделю, а при меньшем весе — быстрее 1 % веса в неделю. Еда урезается не больше чем на четверть привычного рациона и никогда не ниже дневной границы, а цель — не ниже здорового веса (ИМТ 20); при ИМТ 20,5 и ниже цель снижения веса не ставится.</li>
 <li data-note="N40">Перед открытием «Цели» страница условий просит отметку «Мне 18 лет или больше. Прочитано и принято». Возраст определяется по году рождения: «Цель» открывается с календарного года, в котором исполняется 19, первый введённый год сохраняется, а если Google Play сообщает, что аккаунт детский или под родительским контролем, «Цель» остаётся закрытой.</li>
 </ul>
 </section>
-<section class="release-category" aria-labelledby="ru-0-30-improved"><h2 id="ru-0-30-improved">Улучшено</h2>
-<h3>Старт, дорожка и бег</h3>
+<section class="release-category" aria-labelledby="ru-0-30-improved"><h3 id="ru-0-30-improved">Улучшено</h3>
+<h4>Старт, дорожка и бег</h4>
 <ul>
 <li data-note="I01">Везде, где показан велосипед, теперь наш велосипедист.</li>
 <li data-note="I02">На дорожке мальчик на ленте крупнее и движется плавнее, в том числе в свободном режиме.</li>
@@ -196,24 +299,24 @@ bdi { unicode-bidi: isolate; }
 <li data-note="I04">На экране бега пульс и значок GPS стоят в одной строке под заголовком.</li>
 <li data-note="I08">«Старт» и карта работают плавнее: карта не перезагружается при смене плитки, кадры персонажей готовятся заранее, а приложение открывается быстрее.</li>
 </ul>
-<h3>Часы</h3>
+<h4>Часы</h4>
 <ul>
 <li data-note="I05">Часы: кнопки паузы, продолжения и финиша одного размера и на одном месте, цифры не заходят под них, версия приложения — в настройках.</li>
 </ul>
-<h3>Поделиться и итоги</h3>
+<h4>Поделиться и итоги</h4>
 <ul>
 <li data-note="I06">Настройка «Скрыть начало и конец» теперь в «Я → Приватность»: каждый конец настраивается отдельно.</li>
 <li data-note="I07">Вверху итога — часы старта и финиша тренировки.</li>
 <li data-note="I09">Итог года показывает только сброшенные килограммы, без настоящих значений веса.</li>
 <li data-note="I10">Экспорт GPX — твоя собственная полная копия трека: строка под кнопкой говорит, что начало и конец не скрыты. Скрытие концов относится к карточкам и видео для отправки.</li>
 </ul>
-<h3>Приватность</h3>
+<h4>Приватность</h4>
 <ul>
 <li data-note="I11">Отчёты об ошибках не содержат ничего о тебе: только твой текст, версии Рицы и Android, сведения о сборке Рицы, марку и модель телефона и, после сбоя, место в коде Рицы. Они уходят только с твоего согласия — «Отправить», согласие отправить отчёт о сбое или, если включены «Отчёты об ошибках», отчёт о сбое при следующем запуске. Ночного отчёта больше нет.</li>
 </ul>
 </section>
-<section class="release-category" aria-labelledby="ru-0-30-fixes"><h2 id="ru-0-30-fixes">Исправлено</h2>
-<h3>Исправлено</h3>
+<section class="release-category" aria-labelledby="ru-0-30-fixes"><h3 id="ru-0-30-fixes">Исправлено</h3>
+<h4>Исправлено</h4>
 <ul>
 <li data-note="F01">Шаги телефона и часов считаются один раз: совместная прогулка не удваивается, отдельные прогулки складываются. Одно число дня на обоих устройствах, без отката назад.</li>
 <li data-note="F02">Шаги быстрее доходят между устройствами. Плитка часов обновляется при изменении итога дня, после обновления приложения и перезагрузки часов.</li>
@@ -444,17 +547,120 @@ bdi { unicode-bidi: isolate; }
 </article>
 </section>
 <section id="en" lang="en" dir="ltr" data-release-language>
+<article class="release" aria-labelledby="en-0-31-title">
+<p class="release-meta"><bdi dir="ltr">0.31-beta</bdi> · <time datetime="2026-11-27">27 November 2026</time></p>
+<h1 id="en-0-31-title">Ritza 0.31 — what’s new</h1>
+<p class="release-intro">Ritza 0.31: the watch gets a new Start with big cards, shadow, hunt, treadmill and intervals, and a new steps tile; Today fits one screen; one icon style; and a cleaner GPS line at stops. Here is everything new, improved and fixed.</p>
+<nav class="release-contents" aria-label="In this release">
+<a href="#en-0-31-new">New</a>
+<a href="#en-0-31-improved">Improved</a>
+<a href="#en-0-31-fixes">Fixed</a>
+</nav>
+<section class="release-category" aria-labelledby="en-0-31-new"><h2 id="en-0-31-new">New</h2>
+<h3>Watch</h3>
+<ul>
+<li data-note="N01">The watch Start screen is a list of big cards with no Start button: tap a card and the 3-2-1 countdown begins. The last choice is on top; below are Steps, the phone link and Settings.</li>
+<li data-note="N02">Race your shadow on the watch: choose your last walk or your last run. Each card shows its distance and average pace; with no such workout yet, the card is dimmed and says what to record first.</li>
+<li data-note="N03">Hunt on the watch: choose Hare or Wolf, then walk or run, and the countdown starts. The last choices are highlighted.</li>
+<li data-note="N04">Treadmill on the watch: walk or run indoors without GPS. Distance comes from steps, and no location access is needed.</li>
+<li data-note="N05">A new interval page on the watch: the current segment and its number, big time left, kilometres and heart rate, the next segment, and a ring with our boy. Segment changes buzz without lighting up the screen, and at the end the watch says the intervals are done.</li>
+<li data-note="N06">A workout started on the phone shows the same mode on the watch: intervals, treadmill, shadow or hunt, also when the watch takes over the recording.</li>
+<li data-note="N07">A new Steps tile on the watch: steps done in big blue numbers, how many are left or a check at the goal, kilometres, kcal and minutes, and a ring that turns from blue to lime. Our boy walks while you look, and at the goal he jumps three times and raises his arms.</li>
+</ul>
+<h3>Phone</h3>
+<ul>
+<li data-note="N08">Today fits on one screen. Next to the rings there are always three rows — steps, walking and running — with a check when one is done. The streak now sits in one row with distance, calories and movement. The top keeps one height, so nothing below jumps.</li>
+<li data-note="N09">When a watch is found, Today offers to install Ritza on it. If the card is closed, a hint shows where to find it later: your avatar → Watch &amp; heart rate → Install Ritza on your watch.</li>
+<li data-note="N10">Tap the rival plaque at the edge of the map to see both of you for 3 seconds; then the map comes back to you.</li>
+<li data-note="N11">A sticker for Instagram Stories with a background: the Ritza backdrop, a photo from the gallery or a new camera shot. It opens straight in the Stories editor.</li>
+<li data-note="N12">New phone: after the language, Ritza asks “Had Ritza on another phone?”, finds the newest copy on Google Drive and brings the history back in one tap. Starting out? “Start fresh”.</li>
+<li data-note="N13">Watch &amp; heart rate: pick a watch, a band or a chest strap, each with its own picture and a guide for the model. Ritza checks a sensor that is already connected first, then looks nearby; headphones, speakers and cars are not offered.</li>
+</ul>
+<h3>Voices</h3>
+<ul>
+<li data-note="N14">The high heart-rate warning now includes the number: after the character’s line, the narrator says the current heart rate.</li>
+<li data-note="N15">In the hunt, the Hare and the Wolf now say when we switch from walking to running, as they already did for running to walking.</li>
+</ul>
+</section>
+<section class="release-category" aria-labelledby="en-0-31-improved"><h2 id="en-0-31-improved">Improved</h2>
+<h3>Watch</h3>
+<ul>
+<li data-note="I01">The watch workout time starts right at the end of 3-2-1 and moves every second, with no long stop at 0:00. Pause and auto-pause hold the time, and it continues from there after resuming.</li>
+<li data-note="I02">On the watch, the Back button and a swipe right go back one step on every choice screen; Back during the countdown cancels the start.</li>
+<li data-note="I03">On the watch start cards our boy moves only while you look at the screen, for a few seconds, then stands still.</li>
+<li data-note="I13">On the watch, the boy walks or runs on the km ring, the shadow runs on the same ring, and the Hare and the Wolf run on the chase arc while we look at the screen.</li>
+</ul>
+<h3>Workout and map</h3>
+<ul>
+<li data-note="I04">Your marker sits in the middle of the visible map in every workout mode, in 2D and 3D; before, it sat noticeably lower.</li>
+<li data-note="I05">The rival plaque sits right at the edge of the map and moves around buttons and gauges instead of covering them; its arrow points to where the rival really is, also in Hebrew.</li>
+<li data-note="I06">With the workout panel collapsed, the current interval and the time left show above the map.</li>
+<li data-note="I07">Treadmill intervals name the warm-up and cool-down, and the next segment shows its real values; without set speeds it shows only the duration.</li>
+<li data-note="I08">In a hunt, the carrot gauge shows what is in the basket now — what goes to the pantry at the finish. The watch summary shows the pantry separately.</li>
+<li data-note="I09">Hunts are named with your role, Hare or Wolf, in History, in the summary and on the watch.</li>
+<li data-note="I10">As the Wolf, before GPS has found you, the map shows your wolf marker instead of an empty spot.</li>
+<li data-note="I11">With TalkBack, the rival plaque and the workout title are buttons with clear labels.</li>
+<li data-note="I14">The map turns within 1–2 seconds at a corner and at once on a U-turn; on a straight it stays calm.</li>
+<li data-note="I15">On the map, the boy on the bike is now as tall as the walking boy.</li>
+</ul>
+<h3>Look</h3>
+<ul>
+<li data-note="I12">One icon style for every number: a flame for calories, lightning for the streak, a green route for kilometres, an orange stopwatch for minutes and blue footprints for steps — on Today, in workouts and summaries, on cards and stickers, in widgets, the steps notification and on the watch.</li>
+<li data-note="I16">Today opens faster: the day’s first numbers show at once and the steps count up.</li>
+</ul>
+<h3>Voices</h3>
+<ul>
+<li data-note="I17">Shira, the Hebrew narrator, has a new voice: every line was re-recorded.</li>
+<li data-note="I18">In Hebrew hunts, the Hare and the Wolf talk about the distance in the “we” form, the same for everyone.</li>
+</ul>
+</section>
+<section class="release-category" aria-labelledby="en-0-31-fixes"><h2 id="en-0-31-fixes">Fixed</h2>
+<h3>Fixed</h3>
+<ul>
+<li data-note="F01">A detour into a shop is erased from the line and the route also after a manual pause at the stop, and when Continue is pressed after already walking on.</li>
+<li data-note="F02">No more curl or loop drawn at a stop, even when GPS skips points or goes quiet for a few seconds.</li>
+<li data-note="F03">A detour is also erased on phones whose GPS gives no direction of movement: the way back is recognised from places alone.</li>
+<li data-note="F04">At a stop, no phantom backwards loop and no extra metres: a stretch of 121–125 m by steps that counted as 136 m now counts 129 m.</li>
+<li data-note="F05">On poor GPS our boy follows without lagging and then jumping: the lag is about half (6 m instead of 12.6 m), the biggest jump 11 m instead of 28 m, and the line is no longer dashed.</li>
+<li data-note="F06">After a pause our boy appears at once where the new stretch begins, instead of standing still and then jumping about 26 m.</li>
+<li data-note="F07">The line and the distance agree: the counted metres never exceed the line, and on clean GPS the line is at most 1 % longer.</li>
+<li data-note="F08">Running out and back through a stop is counted with your running stride: 194–195 m of 198 m instead of 182 m.</li>
+<li data-note="F09">On a walk, the line and the distance can no longer run ahead of your steps and speed.</li>
+<li data-note="F10">Setting off again after a stop keeps the line whole and no longer loses about 8 m.</li>
+<li data-note="F11">The rival appears at once on its real path after the screen turns on, after returning to the app or after a pause, instead of gliding across city blocks.</li>
+<li data-note="F12">The rival no longer hops on sparse GPS or at a fast pace; a rival behind that reaches the end of its trail follows our new track, and no line is drawn across a pause.</li>
+<li data-note="F13">Heart rate from the watch reaches the phone more often: before, long gaps without a fresh reading took over a fifth of one walk.</li>
+<li data-note="F14">With the watch screen off, heart-rate updates no longer stop now and then.</li>
+<li data-note="F15">Pause is quiet on the phone and the watch: the notification no longer refreshes again and again, and on auto-pause the watch time stops at the same number as the phone.</li>
+<li data-note="F16">In a workout led by the watch, the heart indicator on the phone no longer drops out for a moment without a reading.</li>
+<li data-note="F17">The watch shows the same kilometres, kcal and minutes as Today, including a corrected treadmill distance.</li>
+<li data-note="F18">With large text, the four cells of Today&#x27;s movement row share one caption size and the units sit on their own line.</li>
+<li data-note="F19">On the watch walk summary, the average heart rate caption wraps instead of being cut off.</li>
+<li data-note="F20">In a hunt on the watch, the kilometre icon no longer touches the wolf.</li>
+<li data-note="F21">In the watch shadow choice, the distance and pace stay together on one line.</li>
+<li data-note="F22">Watch start cards no longer go blank while they scroll to the edge of the screen.</li>
+<li data-note="F23">With large text on the watch, start rows grow and captions wrap on whole words, away from the round edge.</li>
+<li data-note="F24">The shadow gap number, its colour and its caption always agree; within half a metre there is no minus, and it says we are level with the shadow.</li>
+<li data-note="F25">Deleting workouts from Health Connect no longer gets stuck on step records from older versions.</li>
+<li data-note="F26">Auto-pause without GPS, for example in a shop: walking around no longer starts a new pause, steps on the spot no longer end it, and a slow walk ends it within 5 seconds. On a bike, a quiet step counter no longer holds the pause.</li>
+<li data-note="F27">When pairing, a band is saved only while its heart rate is actually coming in.</li>
+<li data-note="F28">The watch heart rate no longer drops out on short sensor gaps and refreshes while we look at the screen.</li>
+<li data-note="F29">With 200 % text, device names in Watch &amp; heart rate are no longer cut.</li>
+</ul>
+</section>
+<a class="back-top" href="#en">Back to top</a>
+</article>
 <article class="release" aria-labelledby="en-0-30-title">
 <p class="release-meta"><bdi dir="ltr">0.30-beta</bdi> · <time datetime="2026-10-31">31 October 2026</time></p>
-<h1 id="en-0-30-title">Ritza 0.30 — what’s new</h1>
+<h2 id="en-0-30-title">Ritza 0.30 — what’s new</h2>
 <p class="release-intro">Since 0.22: Ritza on your watch, a new Start, treadmill and bike recording, workout editing, a shared step count and Share with videos. Here is the full list of additions, improvements and fixes.</p>
 <nav class="release-contents" aria-label="In this release">
 <a href="#en-0-30-new">New</a>
 <a href="#en-0-30-improved">Improved</a>
 <a href="#en-0-30-fixes">Fixed</a>
 </nav>
-<section class="release-category" aria-labelledby="en-0-30-new"><h2 id="en-0-30-new">New</h2>
-<h3>Watch</h3>
+<section class="release-category" aria-labelledby="en-0-30-new"><h3 id="en-0-30-new">New</h3>
+<h4>Watch</h4>
 <ul>
 <li data-note="N01">Ritza on Wear OS watches: start a walk or run on your wrist and record heart rate and workouts without the phone nearby.</li>
 <li data-note="N02">Choose Hare or Wolf on the watch. Your chosen loop’s shadow arrives from the phone in advance, ready for a start without the phone.</li>
@@ -464,7 +670,7 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N26">Starting on the watch does not wait for GPS: with no signal the watch says so and distance comes from steps.</li>
 <li data-note="N27">The watch has a Health data screen that explains why heart rate and GPS are needed and points to the privacy policy on the phone; if access is refused, the watch says what to allow.</li>
 </ul>
-<h3>Start and recording</h3>
+<h4>Start and recording</h4>
 <ul>
 <li data-note="N06">A new Start: four tiles for Walk, Run, Bike and Hunt. Walking and running have Free, Intervals, Shadow and Treadmill modes.</li>
 <li data-note="N07">Set intervals right on Start: run, walk, cycles and walking before and after; treadmill intervals also have segment speeds.</li>
@@ -476,7 +682,7 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N28">Intervals are clearer: the plan appears in big figures — minutes and km/h, or the time of each phase — and Edit opens a window in the middle of the page. Before the start choose a 3, 5 or 10 second countdown, or a Signal. The same on a treadmill and outdoors.</li>
 <li data-note="N29">A bike ride’s route and speed stay in Ritza and are not sent to Health Connect.</li>
 </ul>
-<h3>Workouts and loops</h3>
+<h4>Workouts and loops</h4>
 <ul>
 <li data-note="N13">The summary pencil opens Edit workout, bringing activity type, crop, GPX export and deletion together.</li>
 <li data-note="N14">Crop the start or end of a recorded workout using the map and speed strip; see the new boundaries and totals before saving.</li>
@@ -484,7 +690,7 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N16">Laps are found automatically on returns to the starting place after at least two full laps. Tap a lap or kilometre bar in the summary for its duration, start/end clock times and pace.</li>
 <li data-note="N17">Refine loop: when repeated laps consistently differ from the drawn line, compare the lines and update the saved loop. The workout’s recorded GPS distance stays unchanged.</li>
 </ul>
-<h3>Devices and heart rate</h3>
+<h4>Devices and heart rate</h4>
 <ul>
 <li data-note="N18">“What is on your wrist?” offers watch, band, chest strap or phone only. Scan first, then get setup steps by brand; Wear OS has a link to install Ritza on the watch.</li>
 <li data-note="N19">If a device connects but sends no heart rate, a dedicated help sheet explains what to check. You can continue without heart rate.</li>
@@ -492,41 +698,41 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N31">Help for your phone’s make: in first setup and in Me → Features &amp; access, rows such as battery, autostart, notifications, location and activity have a “How to on …” button. Ritza recognises your phone’s make by itself and shows drawn steps in order, in the app’s language; the steps also work offline.</li>
 <li data-note="N35">Watch app on the phone: when the phone puts the watch&#x27;s app to sleep and the watch&#x27;s steps arrive late, Ritza says so on Today and shows the steps for your phone brand — unrestricted battery and autostart.</li>
 </ul>
-<h3>Progress and recaps</h3>
+<h4>Progress and recaps</h4>
 <ul>
 <li data-note="N20">An Age-graded running card in summaries, records and sharing: a reference for outdoor road 5 km and 10 km efforts using birth year and sex. It compares with a running standard, not the percentage of people behind you.</li>
 <li data-note="N21">The main trophy of the year considers the medal’s tier and how challenging the achievement was for you, with an explanation of what made it stand out.</li>
 <li data-note="N22">Your week has a compact Today row that leaves after two opens or dismissal. Week and year sit together in History, with unseen recaps highlighted.</li>
 </ul>
-<h3>Sharing</h3>
+<h4>Sharing</h4>
 <ul>
 <li data-note="N23">Hide each route end separately in shared pictures and videos: 200 m each by default. For loop workouts, hide the approach and way home while keeping the loop whole; the original and GPX stay unchanged.</li>
 <li data-note="N24">Three transparent story stickers: route with figures, figures only or route only.</li>
 <li data-note="N32">Share is now a gallery of ready-made options: card, sticker and videos on one page, with one row of apps to send to and no extra choosing screens.</li>
 <li data-note="N33">A 12-second video to send: a 3D flight over the map with houses, a 2D replay, the route alone in 3D or 2D, and a version over your own photo. The route is coloured by pace, the figure runs, the numbers grow and the summary closes the clip.</li>
 </ul>
-<h3>Map and characters</h3>
+<h4>Map and characters</h4>
 <ul>
 <li data-note="N34">Characters turn along the route — toward you, away and sideways — on the map and in the videos: the boy, the cyclist, the hare, the wolf and the shadow. The boy’s clothes never change as he turns.</li>
 </ul>
-<h3>Hunt and pantry</h3>
+<h4>Hunt and pantry</h4>
 <ul>
 <li data-note="N25">Carrots and gear sit beside the hunt settings. The pantry now has a history of earnings, purchases, finds and the balance; a hunt entry opens its summary.</li>
 </ul>
-<h3>Rules and privacy</h3>
+<h4>Rules and privacy</h4>
 <ul>
 <li data-note="N36">Terms and Privacy Policy 3.0 (1 November 2026): Ritza is described as a game and entertainment app, the provider is named — Peter Korsunsky, a private developer in Israel — and Israeli law applies, with sections for the EU, the UK and the US.</li>
 <li data-note="N37">Consent and notice: under Next on the first screen, a line says that by continuing you confirm you are at least 13 and accept the Terms and the Privacy Policy. Ritza remembers the version you accepted, and Today tells you when they change.</li>
 <li data-note="N38">Me → Privacy → Delete all Ritza data: after a confirmation, and with a chance to save a copy first, it deletes Ritza’s data on the phone and the watch and the records Ritza wrote to Health Connect. Copies on Google Drive and ones you sent stay with you.</li>
 </ul>
-<h3>Route to the goal</h3>
+<h4>Route to the goal</h4>
 <ul>
 <li data-note="N39">Plan safety: Goal never plans a loss faster than 1 kg a week, or 1 % of body weight a week at a lower weight. Food is cut by at most a quarter of your usual intake and never below the daily floor, and the goal is never below a healthy weight (BMI 20); at a BMI of 20.5 or less no weight-loss goal is set.</li>
 <li data-note="N40">Before Goal opens, a conditions page asks for a tick: “I am 18 or older. Read and accepted”. Age is judged by year of birth: Goal opens from the calendar year you turn 19, the first year you entered is kept, and Goal stays closed if Google Play says the account is a child’s or supervised.</li>
 </ul>
 </section>
-<section class="release-category" aria-labelledby="en-0-30-improved"><h2 id="en-0-30-improved">Improved</h2>
-<h3>Start, treadmill and running</h3>
+<section class="release-category" aria-labelledby="en-0-30-improved"><h3 id="en-0-30-improved">Improved</h3>
+<h4>Start, treadmill and running</h4>
 <ul>
 <li data-note="I01">Our cyclist now marks the bike everywhere a bike is shown.</li>
 <li data-note="I02">On the treadmill our boy is bigger on the belt and moves more smoothly, in free mode too.</li>
@@ -534,24 +740,24 @@ bdi { unicode-bidi: isolate; }
 <li data-note="I04">On the run screen the heart rate and the GPS badge share one row under the header.</li>
 <li data-note="I08">Start and the map run more smoothly: the map no longer reloads when you switch tiles, the characters&#x27; frames are prepared in advance, and the app opens faster.</li>
 </ul>
-<h3>Watch</h3>
+<h4>Watch</h4>
 <ul>
 <li data-note="I05">Watch: the pause, resume and finish buttons share one size and place, the figures never run under them, and the app version is in Settings.</li>
 </ul>
-<h3>Sharing and summaries</h3>
+<h4>Sharing and summaries</h4>
 <ul>
 <li data-note="I06">The Hide start and end setting now lives in Me → Privacy, with each end set separately.</li>
 <li data-note="I07">The top of the summary shows the workout’s start and end times.</li>
 <li data-note="I09">The year recap shows only the kilograms lost, not the actual weights.</li>
 <li data-note="I10">A GPX export is your own full copy of the track: a line under the button says its start and end are not hidden. Hiding the ends applies to shared cards and videos.</li>
 </ul>
-<h3>Privacy</h3>
+<h4>Privacy</h4>
 <ul>
 <li data-note="I11">Error reports hold nothing about you: only your words, the Ritza and Android versions, the build details, the phone’s make and model and, after a crash, the place in Ritza’s code. They go only with your yes — Send, agreeing to send a crash, or, if you switch “Error reports” on, a crash at the next start. The nightly report is gone.</li>
 </ul>
 </section>
-<section class="release-category" aria-labelledby="en-0-30-fixes"><h2 id="en-0-30-fixes">Fixed</h2>
-<h3>Fixed</h3>
+<section class="release-category" aria-labelledby="en-0-30-fixes"><h3 id="en-0-30-fixes">Fixed</h3>
+<h4>Fixed</h4>
 <ul>
 <li data-note="F01">Phone and watch steps count once: walking together is not doubled, and separate walks add up. Both devices use one daily number without going backwards.</li>
 <li data-note="F02">Steps reach the other device sooner. The watch tile refreshes when the daily total changes, after an app update and after a watch reboot.</li>
@@ -782,17 +988,120 @@ bdi { unicode-bidi: isolate; }
 </article>
 </section>
 <section id="he" lang="he" dir="rtl" data-release-language>
+<article class="release" aria-labelledby="he-0-31-title">
+<p class="release-meta"><bdi dir="ltr">0.31-beta</bdi> · <time datetime="2026-11-27">⁨27⁩ בנובמבר ⁨2026⁩</time></p>
+<h1 id="he-0-31-title">ריצה ⁨0.31⁩ — מה חדש</h1>
+<p class="release-intro">ריצה ⁨0.31⁩: בשעון — מסך התחלה חדש עם כרטיסים גדולים, צל, ציד, הליכון, אינטרוולים ואריח צעדים חדש; ״היום״ במסך אחד; סגנון סמלים אחד וקו ⁨GPS⁩ נקי יותר בעצירות. כאן כל התוספות, השיפורים והתיקונים.</p>
+<nav class="release-contents" aria-label="בעדכון הזה">
+<a href="#he-0-31-new">חדש</a>
+<a href="#he-0-31-improved">שופר</a>
+<a href="#he-0-31-fixes">תוקן</a>
+</nav>
+<section class="release-category" aria-labelledby="he-0-31-new"><h2 id="he-0-31-new">חדש</h2>
+<h3>שעון</h3>
+<ul>
+<li data-note="N01">מסך ההתחלה בשעון הוא רשימה של כרטיסים גדולים בלי כפתור ״התחלה״: נוגעים בכרטיס והספירה לאחור ⁨3–2–1⁩ מתחילה. הבחירה האחרונה מופיעה למעלה, ומתחתיה צעדים, החיבור לטלפון והגדרות.</li>
+<li data-note="N02">מרוץ מול הצל בשעון: בוחרים את ההליכה האחרונה או את הריצה האחרונה. בכל כרטיס מופיעים המרחק והקצב הממוצע; אם עדיין אין אימון כזה, הכרטיס מעומעם ומסביר מה להקליט קודם.</li>
+<li data-note="N03">ציד בשעון: בוחרים ארנב או זאב, אחר כך הליכה או ריצה, והספירה לאחור מתחילה. הבחירות האחרונות מודגשות.</li>
+<li data-note="N04">הליכון בשעון: הליכה או ריצה על הליכון בלי ⁨GPS⁩. המרחק מחושב לפי הצעדים, ואין צורך בגישה למיקום.</li>
+<li data-note="N05">מסך אינטרוולים חדש בשעון: המקטע הנוכחי ומספרו, הזמן שנשאר באותיות גדולות, קילומטרים ודופק, המקטע הבא וטבעת עם הילד שלנו. החלפת מקטע מורגשת ברטט בלי להדליק את המסך, ובסוף השעון מודיע שהאינטרוולים הושלמו.</li>
+<li data-note="N06">אימון שהתחיל בטלפון מוצג בשעון באותו מצב: אינטרוולים, הליכון, צל או ציד, גם כשהשעון ממשיך את ההקלטה.</li>
+<li data-note="N07">אריח צעדים חדש בשעון: הצעדים שנספרו בספרות גדולות בכחול, כמה נשאר או סימן וי ביעד, קילומטרים, קלוריות ודקות, וטבעת שעוברת מכחול לירוק ליים. הילד שלנו הולך כשמסתכלים, וביעד הוא קופץ שלוש פעמים ומרים ידיים.</li>
+</ul>
+<h3>טלפון</h3>
+<ul>
+<li data-note="N08">״היום״ נכנס כולו למסך אחד. ליד הטבעות תמיד יש שלוש שורות — צעדים, הליכה וריצה — עם סימן וי כשהיעד הושג. הרצף נמצא עכשיו באותה שורה עם המרחק, הקלוריות והתנועה. החלק העליון שומר על אותו גובה, ושום דבר מתחתיו לא קופץ.</li>
+<li data-note="N09">כשנמצא שעון, מסך ״היום״ מציע להתקין עליו את ״ריצה״. אם סוגרים את הכרטיס, רמז מראה איפה למצוא את זה אחר כך: הדמות בפרופיל ← ״שעון ודופק״ ← ״התקנת ריצה בשעון״.</li>
+<li data-note="N10">נגיעה בתווית של היריב בקצה המפה מציגה את שנינו למשך ⁨3⁩ שניות, ואז המפה חוזרת אלינו.</li>
+<li data-note="N11">מדבקה לסטוריז של ⁨Instagram⁩ עם רקע: הרקע של ריצה, תמונה מהגלריה או צילום חדש מהמצלמה. היא נפתחת ישר בעורך הסטוריז.</li>
+<li data-note="N12">טלפון חדש: אחרי בחירת השפה ריצה שואלת ״ריצה הייתה בטלפון אחר?״, מוצאת את הגיבוי העדכני ב־⁨Google Drive⁩ ומחזירה את ההיסטוריה בנגיעה אחת. מתחילים מאפס? ״התחלה נקייה״.</li>
+<li data-note="N13">״שעון ודופק״: בוחרים שעון, צמיד או רצועת חזה — לכל אחד ציור משלו והסבר לפי הדגם. ריצה בודקת קודם חיישן שכבר מחובר ואז מחפשת בסביבה; אוזניות, רמקולים ומכוניות לא מוצעים.</li>
+</ul>
+<h3>קולות</h3>
+<ul>
+<li data-note="N14">האזהרה על דופק גבוה כוללת עכשיו את המספר: אחרי המשפט של הדמות, הקריין אומר את הדופק הנוכחי.</li>
+<li data-note="N15">בציד, הארנב והזאב אומרים עכשיו כשעוברים מהליכה לריצה — כמו שכבר אמרו על המעבר להליכה.</li>
+</ul>
+</section>
+<section class="release-category" aria-labelledby="he-0-31-improved"><h2 id="he-0-31-improved">שופר</h2>
+<h3>שעון</h3>
+<ul>
+<li data-note="I01">זמן האימון בשעון מתחיל לרוץ מיד בסוף ⁨3–2–1⁩ ומתקדם כל שנייה, בלי עצירה ארוכה על ⁨0:00⁩. בהשהיה ובהשהיה אוטומטית הזמן עוצר, ואחרי ההמשך הוא ממשיך מאותה נקודה.</li>
+<li data-note="I02">בשעון, כפתור החזרה והחלקה ימינה חוזרים צעד אחד אחורה בכל מסך בחירה; חזרה בזמן הספירה לאחור מבטלת את ההתחלה.</li>
+<li data-note="I03">בכרטיסי ההתחלה בשעון הילד שלנו זז רק כשמסתכלים על המסך, כמה שניות, ואז עומד במקום.</li>
+<li data-note="I13">בשעון, הילד הולך או רץ על טבעת הקילומטרים, הצל רץ על אותה טבעת, והארנב והזאב רצים על קשת המרדף — כל עוד מסתכלים על המסך.</li>
+</ul>
+<h3>אימון ומפה</h3>
+<ul>
+<li data-note="I04">הסמן שלנו נמצא בדיוק במרכז המפה הגלויה בכל מצבי האימון, ב־⁨2D⁩ וב־⁨3D⁩; קודם הוא היה נמוך יותר.</li>
+<li data-note="I05">התווית של היריב נמצאת ממש בקצה המפה ועוקפת כפתורים ומדדים בלי לכסות אותם; החץ מצביע על המקום שבו היריב נמצא באמת, גם בעברית.</li>
+<li data-note="I06">כשלוח האימון מכווץ, המקטע הנוכחי והזמן שנשאר מוצגים מעל המפה.</li>
+<li data-note="I07">באינטרוולים בהליכון החימום והשחרור מופיעים בשמם, והמקטע הבא מציג את הערכים האמיתיים שלו; אם לא הוגדרו מהירויות, מוצג רק משך הזמן.</li>
+<li data-note="I08">בציד, מד הגזרים מראה מה יש בסל עכשיו — זה מה שיעבור למזווה בסיום. בסיכום בשעון המזווה מוצג בנפרד.</li>
+<li data-note="I09">אימוני ציד נקראים לפי התפקיד, ארנב או זאב, ב״היסטוריה״, בסיכום ובשעון.</li>
+<li data-note="I10">בתפקיד הזאב, לפני שה־⁨GPS⁩ מצא אותנו, במפה מופיע סמן הזאב שלנו ולא מקום ריק.</li>
+<li data-note="I11">עם ⁨TalkBack⁩, התווית של היריב ושם האימון הם כפתורים עם תיאור ברור.</li>
+<li data-note="I14">המפה מסתובבת תוך ⁨1–2⁩ שניות בפינה ומיד בפניית פרסה; בקו ישר היא נשארת רגועה.</li>
+<li data-note="I15">במפה, הילד על האופניים גבוה עכשיו כמו הילד שהולך.</li>
+</ul>
+<h3>מראה</h3>
+<ul>
+<li data-note="I12">סגנון סמלים אחד לכל המספרים: להבה לקלוריות, ברק לרצף, מסלול ירוק לקילומטרים, שעון עצר כתום לדקות ועקבות כחולות לצעדים. כך בכל מקום: ״היום״, האימון והסיכומים, כרטיסים ומדבקות, ווידג׳טים, התראת הצעדים והשעון.</li>
+<li data-note="I16">״היום״ נפתח מהר יותר: המספרים הראשונים של היום מופיעים מיד והצעדים נספרים מול העיניים.</li>
+</ul>
+<h3>קולות</h3>
+<ul>
+<li data-note="I17">לשירה, הקריינית בעברית, יש קול חדש: כל המשפטים שלה הוקלטו מחדש.</li>
+<li data-note="I18">בציד בעברית, הארנב והזאב מדברים על המרחק בלשון ״אנחנו״, אותו דבר לכולם.</li>
+</ul>
+</section>
+<section class="release-category" aria-labelledby="he-0-31-fixes"><h2 id="he-0-31-fixes">תוקן</h2>
+<h3>תוקן</h3>
+<ul>
+<li data-note="F01">הסטייה לחנות נמחקת מהקו ומהמסלול גם אחרי השהיה ידנית בעצירה, וגם כשלוחצים על ״המשך״ אחרי שכבר התרחקנו.</li>
+<li data-note="F02">בעצירות כבר לא מצוירים סלסול או לולאה, גם כשה־⁨GPS⁩ מדלג על נקודות או שותק כמה שניות.</li>
+<li data-note="F03">הסטייה נמחקת גם בטלפונים שה־⁨GPS⁩ שלהם לא מדווח על כיוון התנועה: את החזרה מזהים לפי המקומות בלבד.</li>
+<li data-note="F04">בעצירה כבר אין לולאה אחורה שלא הייתה ואין מטרים מיותרים: קטע של ⁨121–125⁩ מ׳ לפי הצעדים, שנספר כ־⁨136⁩ מ׳, נספר עכשיו כ־⁨129⁩ מ׳.</li>
+<li data-note="F05">כשקליטת ה־⁨GPS⁩ חלשה, הילד שלנו הולך אחרינו בלי לפגר ואז לקפוץ: הפיגור קטן בערך בחצי (⁨6⁩ מ׳ במקום ⁨12.6⁩ מ׳), הקפיצה הגדולה ביותר היא ⁨11⁩ מ׳ במקום ⁨28⁩ מ׳, והקו כבר לא מקווקו.</li>
+<li data-note="F06">אחרי השהיה הילד שלנו מופיע מיד בתחילת הקטע החדש, במקום לעמוד במקום ואז לקפוץ כ־⁨26⁩ מ׳.</li>
+<li data-note="F07">הקו והמרחק תואמים: המטרים שנספרו לא עולים על הקו, וכשה־⁨GPS⁩ נקי הקו ארוך לכל היותר ב־⁨1%⁩.</li>
+<li data-note="F08">ריצה הלוך וחזור דרך עצירה נספרת לפי צעד הריצה: ⁨194–195⁩ מ׳ מתוך ⁨198⁩ מ׳ במקום ⁨182⁩ מ׳.</li>
+<li data-note="F09">בהליכה הקו והמרחק כבר לא מקדימים את הצעדים ואת המהירות שלנו.</li>
+<li data-note="F10">כשממשיכים ללכת אחרי עצירה, הקו נשאר רציף וכ־⁨8⁩ מ׳ כבר לא אובדים.</li>
+<li data-note="F11">היריב מופיע מיד על המסלול האמיתי שלו אחרי הדלקת המסך, חזרה לאפליקציה או השהיה, במקום לגלוש ישר מעל גושי בניינים.</li>
+<li data-note="F12">היריב כבר לא קופץ כשנקודות ה־⁨GPS⁩ דלילות או בקצב מהיר; יריב מאחור שמגיע לסוף העקבות שלו ממשיך במסלול החדש שלנו, ולא מצויר קו מעל השהיה.</li>
+<li data-note="F13">הדופק מהשעון מגיע לטלפון לעתים קרובות יותר: קודם פערים ארוכים בלי קריאה חדשה תפסו יותר מחמישית מהליכה אחת.</li>
+<li data-note="F14">כשמסך השעון כבוי, עדכוני הדופק כבר לא נעצרים מדי פעם.</li>
+<li data-note="F15">ההשהיה שקטה בטלפון ובשעון: ההתראה כבר לא מתעדכנת שוב ושוב, ובהשהיה אוטומטית הזמן בשעון עוצר על אותו מספר כמו בטלפון.</li>
+<li data-note="F16">באימון שהשעון מוביל, סמל הדופק בטלפון כבר לא נעלם לרגע כשאין קריאה.</li>
+<li data-note="F17">השעון מציג את אותם קילומטרים, קלוריות ודקות כמו ״היום״, כולל מרחק הליכון שתוקן.</li>
+<li data-note="F18">בגופן גדול, לארבעת התאים בשורת התנועה ב״היום״ יש אותו גודל כיתוב, והיחידות נמצאות בשורה משלהן.</li>
+<li data-note="F19">בסיכום ההליכה בשעון, הכיתוב של הדופק הממוצע עובר לשורה הבאה במקום להיחתך.</li>
+<li data-note="F20">בציד בשעון, סמל הקילומטרים כבר לא נוגע בזאב.</li>
+<li data-note="F21">בבחירת הצל בשעון, המרחק והקצב נשארים יחד באותה שורה.</li>
+<li data-note="F22">כרטיסי ההתחלה בשעון כבר לא מתרוקנים כשהם נגללים לקצה המסך.</li>
+<li data-note="F23">בגופן גדול בשעון, שורות ההתחלה גדלות והכיתובים עוברים שורה במילים שלמות, הרחק מהקצה העגול.</li>
+<li data-note="F24">מספר הפער מהצל, הצבע שלו והכיתוב תמיד תואמים; בטווח של חצי מטר אין סימן מינוס, וכתוב שאנחנו ממש לצד הצל.</li>
+<li data-note="F25">מחיקת אימונים מ־⁨Health Connect⁩ כבר לא נתקעת ברשומות צעדים מגרסאות ישנות.</li>
+<li data-note="F26">השהיה אוטומטית בלי ⁨GPS⁩, למשל בחנות: כשמסתובבים לא מתחילה השהיה חדשה, צעדים במקום לא מסיימים אותה, והליכה איטית מסיימת אותה תוך ⁨5⁩ שניות. באופניים, מונה צעדים שקט כבר לא מחזיק את ההשהיה.</li>
+<li data-note="F27">בחיבור, צמיד נשמר רק כל עוד הדופק ממנו באמת מגיע.</li>
+<li data-note="F28">הדופק בשעון כבר לא נעלם בהפסקות קצרות של החיישן ומתעדכן כל עוד מסתכלים על המסך.</li>
+<li data-note="F29">בגופן ⁨200%⁩, שמות המכשירים ב״שעון ודופק״ כבר לא נחתכים.</li>
+</ul>
+</section>
+<a class="back-top" href="#he">לראש העמוד</a>
+</article>
 <article class="release" aria-labelledby="he-0-30-title">
 <p class="release-meta"><bdi dir="ltr">0.30-beta</bdi> · <time datetime="2026-10-31">⁨31⁩ באוקטובר ⁨2026⁩</time></p>
-<h1 id="he-0-30-title">ריצה ⁨0.30⁩ — מה חדש</h1>
+<h2 id="he-0-30-title">ריצה ⁨0.30⁩ — מה חדש</h2>
 <p class="release-intro">מאז ⁨0.22⁩: ריצה בשעון, מסך התחלה חדש, הקלטת הליכון ואופניים, עריכת אימונים, מספר צעדים משותף ושיתוף עם סרטונים. כאן הרשימה המלאה של התוספות, השיפורים והתיקונים.</p>
 <nav class="release-contents" aria-label="בעדכון הזה">
 <a href="#he-0-30-new">חדש</a>
 <a href="#he-0-30-improved">שופר</a>
 <a href="#he-0-30-fixes">תוקן</a>
 </nav>
-<section class="release-category" aria-labelledby="he-0-30-new"><h2 id="he-0-30-new">חדש</h2>
-<h3>שעון</h3>
+<section class="release-category" aria-labelledby="he-0-30-new"><h3 id="he-0-30-new">חדש</h3>
+<h4>שעון</h4>
 <ul>
 <li data-note="N01">ריצה בשעוני ⁨Wear OS⁩: אפשר להתחיל הליכה או ריצה מהשעון ולהקליט דופק ואימון גם בלי הטלפון לידך.</li>
 <li data-note="N02">אפשר לבחור ארנב או זאב בשעון. הצל של המסלול שנבחר מגיע מהטלפון מראש, ואפשר להתחיל איתו גם בלי הטלפון.</li>
@@ -802,7 +1111,7 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N26">ההתחלה בשעון לא ממתינה ל־⁨GPS⁩: אם אין קליטה, השעון מודיע על כך והמרחק נמדד לפי צעדים.</li>
 <li data-note="N27">בשעון יש מסך ״נתוני בריאות״ שמסביר למה צריך דופק ו־⁨GPS⁩ ומפנה למדיניות הפרטיות בטלפון; אם ההרשאה נדחתה, השעון מציין מה לאשר.</li>
 </ul>
-<h3>התחלה והקלטה</h3>
+<h4>התחלה והקלטה</h4>
 <ul>
 <li data-note="N06">מסך התחלה חדש: ארבעה אריחים להליכה, ריצה, אופניים וציד. להליכה ולריצה יש מצבי חופשי, אינטרוולים, צל והליכון.</li>
 <li data-note="N07">האינטרוולים מוגדרים במסך ההתחלה: ריצה, הליכה, מחזורים והליכה לפני ואחרי; בהליכון אפשר לקבוע גם מהירות לכל מקטע.</li>
@@ -814,7 +1123,7 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N28">האינטרוולים ברורים יותר: התוכנית מוצגת במספרים גדולים — דקות וקמ״ש, או משך כל שלב — וכפתור העריכה פותח חלון במרכז העמוד. לפני ההתחלה אפשר לבחור ספירה לאחור של ⁨3⁩, ⁨5⁩ או ⁨10⁩ שניות, או ״צליל״. כך בהליכון וכך בחוץ.</li>
 <li data-note="N29">המסלול והמהירות של הקלטת רכיבה נשארים באפליקציה ולא נשלחים ל־⁨Health Connect⁩.</li>
 </ul>
-<h3>אימונים ומסלולים</h3>
+<h4>אימונים ומסלולים</h4>
 <ul>
 <li data-note="N13">העיפרון בסיכום פותח את ״עריכת אימון״: סוג הפעילות, חיתוך, ייצוא ⁨GPX⁩ ומחיקה במקום אחד.</li>
 <li data-note="N14">אפשר לחתוך את תחילת האימון המוקלט או את סופו בעזרת המפה ורצועת המהירות; הגבולות והנתונים החדשים מוצגים לפני השמירה.</li>
@@ -822,7 +1131,7 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N16">הקפות מזוהות אוטומטית בחזרה למקום ההתחלה אחרי שתי הקפות מלאות לפחות. נגיעה בעמודת הקפה או קילומטר בסיכום מציגה משך, שעת התחלה וסיום וקצב.</li>
 <li data-note="N17">״דיוק הסיבוב״: כשהקפות חוזרות שונות באופן עקבי מהקו שצויר, אפשר להשוות בין הקווים ולעדכן את המסלול השמור. מרחק האימון שנמדד ב־⁨GPS⁩ נשאר ללא שינוי.</li>
 </ul>
-<h3>מכשירים ודופק</h3>
+<h4>מכשירים ודופק</h4>
 <ul>
 <li data-note="N18">״מה יש לך על היד?״ — שעון, צמיד, רצועת חזה או רק טלפון. קודם מחפשים מכשיר, ואז מציגים הוראות לפי היצרן; ל־⁨Wear OS⁩ יש קישור להתקנת ריצה בשעון.</li>
 <li data-note="N19">אם המכשיר מחובר אבל לא מגיע דופק, דף עזרה מסביר מה לבדוק. אפשר להמשיך גם בלי דופק.</li>
@@ -830,41 +1139,41 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N31">עזרה לפי יצרן הטלפון: בהגדרה הראשונה וב״אני ← תכונות והרשאות״, ליד שורות כמו סוללה, הפעלה אוטומטית, התראות, מיקום וגישה לפעילות יש כפתור ״איך מפעילים ב…״. האפליקציה מזהה לבד את יצרן הטלפון ומציגה שלבים מצוירים לפי הסדר, בשפת האפליקציה; השלבים זמינים גם בלי חיבור לרשת.</li>
 <li data-note="N35">אפליקציית השעון בטלפון: כשהטלפון מרדים את אפליקציית השעון והצעדים מהשעון מגיעים באיחור, ריצה מציינת זאת במסך ״היום״ ומציגה את השלבים לפי יצרן הטלפון — סוללה ללא הגבלה והפעלה אוטומטית ברקע.</li>
 </ul>
-<h3>התקדמות וסיכומים</h3>
+<h4>התקדמות וסיכומים</h4>
 <ul>
 <li data-note="N20">כרטיס ״ריצה בהתאמה לגיל״ בסיכום, בשיאים ובתמונה לשיתוף: מדד לריצות כביש של ⁨5⁩ ו־⁨10⁩ ק״מ לפי שנת לידה ומין. זו השוואה לרמת ייחוס בריצה, ולא אחוז האנשים שנשארו מאחור.</li>
 <li data-note="N21">הגביע המרכזי של השנה נבחר לפי דרגת המדליה והקושי האישי של ההישג, עם הסבר למה הוא בולט עבורך.</li>
 <li data-note="N22">״השבוע שלך״ מופיע בשורה קומפקטית ב״היום״ ונעלם אחרי שתי פתיחות או סגירה. ב״היסטוריה״ השבוע והשנה מופיעים יחד, וסיכום שטרם נפתח מודגש.</li>
 </ul>
-<h3>שיתוף</h3>
+<h4>שיתוף</h4>
 <ul>
 <li data-note="N23">בתמונות ובסרטונים לשיתוף אפשר להסתיר כל קצה בנפרד, כברירת מחדל ⁨200⁩ מ׳ מכל צד. באימון במסלול סגור מוסתרות דרכי ההגעה והחזרה והמסלול נשאר שלם; המקור וקובץ ⁨GPX⁩ אינם משתנים.</li>
 <li data-note="N24">שלוש מדבקות שקופות לסטורי: מסלול ונתונים, נתונים בלבד או מסלול בלבד.</li>
 <li data-note="N32">השיתוף הוא עכשיו גלריה של אפשרויות מוכנות: כרטיס, מדבקה וסרטונים בעמוד אחד, ושורה אחת של אפליקציות לשליחה — בלי מסכי בחירה מיותרים.</li>
 <li data-note="N33">סרטון של ⁨12⁩ שניות לשליחה: טיסה תלת־ממדית מעל המפה עם הבניינים, הקרנה חוזרת דו־ממדית, המסלול לבדו בתלת־ממד ובדו־ממד, וגרסה על התמונה שלך. המסלול צבוע לפי הקצב, הדמות רצה, המספרים גדלים ובסוף מופיע הסיכום.</li>
 </ul>
-<h3>מפה ודמויות</h3>
+<h4>מפה ודמויות</h4>
 <ul>
 <li data-note="N34">הדמויות מסתובבות לפי כיוון המסלול — אליך, ממך והלאה ולצדדים — במפה ובסרטונים: הילד, הרוכב, הארנב, הזאב והצל. הבגדים של הילד לא משתנים בפנייה.</li>
 </ul>
-<h3>ציד ומזווה</h3>
+<h4>ציד ומזווה</h4>
 <ul>
 <li data-note="N25">הגזרים והציוד זמינים ליד הגדרות הציד. למזווה נוספה היסטוריה של שלל, קניות, מציאות ויתרה; רשומת ציד פותחת את הסיכום שלו.</li>
 </ul>
-<h3>כללים ופרטיות</h3>
+<h4>כללים ופרטיות</h4>
 <ul>
 <li data-note="N36">תנאי השימוש ומדיניות הפרטיות ⁨3.0⁩ (⁨1⁩ בנובמבר ⁨2026⁩): ריצה מוגדרת כאפליקציית משחק ובידור, הספק מצוין בשמו — פטר קורסונסקי, מפתח עצמאי בישראל — והדין החל הוא הדין הישראלי, עם סעיפים לאיחוד האירופי, לבריטניה ולארה״ב.</li>
 <li data-note="N37">הסכמה והודעה: מתחת ל״הבא״ במסך הראשון מופיעה שורה שלפיה בהמשך השימוש מאשרים שהגיל הוא ⁨13⁩ ומעלה ומקבלים את תנאי השימוש ואת מדיניות הפרטיות. ריצה שומרת את הגרסה שאושרה, ומסך ״היום״ מודיע כשהמסמכים משתנים.</li>
 <li data-note="N38">״אני״ ← ״פרטיות״ ← ״מחיקת כל הנתונים של ריצה״: אחרי אישור, ואחרי אפשרות לשמור קודם עותק, נמחקים הנתונים של ריצה בטלפון ובשעון והרשומות שריצה כתבה ב־⁨Health Connect⁩. עותקים ב־⁨Google Drive⁩ ועותקים שנשלחו נשארים אצלך.</li>
 </ul>
-<h3>מסלול אל היעד</h3>
+<h4>מסלול אל היעד</h4>
 <ul>
 <li data-note="N39">בטיחות התוכנית: ״יעד״ אינו מתכנן ירידה מהירה מ־⁨1⁩ ק״ג בשבוע, ובמשקל נמוך יותר — מהירה מ־⁨1%⁩ ממשקל הגוף בשבוע. המזון אינו מקוצץ ביותר מרבע מהצריכה הרגילה ואינו יורד מתחת לגבול היומי, והיעד אינו נמוך ממשקל תקין (⁨BMI 20⁩); ב־⁨BMI 20.5⁩ ומטה לא נקבע יעד ירידה במשקל.</li>
 <li data-note="N40">לפני ש״יעד״ נפתח, דף תנאים מבקש סימון: ״מלאו לי ⁨18⁩ שנים או יותר. נקרא ואושר״. הגיל נקבע לפי שנת הלידה: ״יעד״ נפתח מהשנה הקלנדרית שבה מלאות ⁨19⁩, שנת הלידה הראשונה שהוזנה נשמרת, ו״יעד״ נשאר סגור אם ⁨Google Play⁩ מדווח שהחשבון הוא של ילד או בפיקוח הורים.</li>
 </ul>
 </section>
-<section class="release-category" aria-labelledby="he-0-30-improved"><h2 id="he-0-30-improved">שופר</h2>
-<h3>התחלה, הליכון וריצה</h3>
+<section class="release-category" aria-labelledby="he-0-30-improved"><h3 id="he-0-30-improved">שופר</h3>
+<h4>התחלה, הליכון וריצה</h4>
 <ul>
 <li data-note="I01">בכל מקום שמוצגים בו אופניים מופיע עכשיו הרוכב שלנו.</li>
 <li data-note="I02">בהליכון הילד שלנו גדול יותר על הרצועה ונע בצורה חלקה יותר, גם במצב חופשי.</li>
@@ -872,24 +1181,24 @@ bdi { unicode-bidi: isolate; }
 <li data-note="I04">במסך האימון הדופק וסימן ה־⁨GPS⁩ באותה שורה מתחת לכותרת.</li>
 <li data-note="I08">המסך ״התחלה״ והמפה פועלים בצורה חלקה יותר: המפה לא נטענת מחדש במעבר בין האריחים, תמונות הדמויות מוכנות מראש, והאפליקציה נפתחת מהר יותר.</li>
 </ul>
-<h3>שעון</h3>
+<h4>שעון</h4>
 <ul>
 <li data-note="I05">בשעון: כפתורי ההשהיה, ההמשך והסיום באותו גודל ובאותו מקום, המספרים לא נכנסים מתחתיהם והגרסה של האפליקציה מופיעה בהגדרות.</li>
 </ul>
-<h3>שיתוף וסיכומים</h3>
+<h4>שיתוף וסיכומים</h4>
 <ul>
 <li data-note="I06">ההגדרה ״הסתרת ההתחלה והסוף״ נמצאת עכשיו ב״אני ← פרטיות״, וכל קצה מוגדר בנפרד.</li>
 <li data-note="I07">בראש הסיכום מוצגות שעת ההתחלה ושעת הסיום של האימון.</li>
 <li data-note="I09">סיכום השנה מציג רק את הקילוגרמים שירדו, בלי המשקלים עצמם.</li>
 <li data-note="I10">ייצוא ⁨GPX⁩ הוא עותק מלא ואישי של המסלול: שורה מתחת לכפתור מציינת שההתחלה והסוף אינם מוסתרים. הסתרת הקצוות חלה על כרטיסים וסרטונים לשיתוף.</li>
 </ul>
-<h3>פרטיות</h3>
+<h4>פרטיות</h4>
 <ul>
 <li data-note="I11">דוחות שגיאה אינם כוללים דבר עליך: רק את הטקסט שלך, את גרסאות ריצה ו־⁨Android⁩, את פרטי הגרסה של ריצה, את יצרן הטלפון ודגמו ובקריסה — את המקום בקוד של ריצה. הם נשלחים רק באישור שלך: ״שליחה״, הסכמה לשלוח דוח קריסה או, אם ״דוחות שגיאה״ מופעלים, דוח קריסה בהפעלה הבאה. הדוח הלילי בוטל.</li>
 </ul>
 </section>
-<section class="release-category" aria-labelledby="he-0-30-fixes"><h2 id="he-0-30-fixes">תוקן</h2>
-<h3>תוקן</h3>
+<section class="release-category" aria-labelledby="he-0-30-fixes"><h3 id="he-0-30-fixes">תוקן</h3>
+<h4>תוקן</h4>
 <ul>
 <li data-note="F01">צעדי הטלפון והשעון נספרים פעם אחת: הליכה עם שניהם אינה מוכפלת, והליכות נפרדות מצטברות. בשני המכשירים מופיע מספר יומי משותף שאינו יורד.</li>
 <li data-note="F02">הצעדים מגיעים מהר יותר בין המכשירים. אריח השעון מתעדכן כשהסכום היומי משתנה, אחרי עדכון האפליקציה ואחרי הפעלה מחדש של השעון.</li>
@@ -1132,7 +1441,7 @@ bdi { unicode-bidi: isolate; }
   </div>
 </footer>
 <script>
-const T = {"ru": {"foot_a11y": "Заявление о доступности", "foot_new": "Что нового", "foot_note": "Рица — игровое и развлекательное приложение, не медицинское. Она не даёт медицинских советов, советов о питании и тренировках.", "foot_privacy": "Политика конфиденциальности", "foot_support": "Поддержка", "foot_terms": "Условия использования", "lang_label": "Язык", "nav_features": "Возможности", "nav_hunt": "Охота", "nav_privacy": "Приватность", "nav_route": "Маршрут к цели", "title": "Рица — что нового", "description": "Полный список нового и исправлений в Рице 0.30."}, "en": {"foot_a11y": "Accessibility statement", "foot_new": "What's new", "foot_note": "Ritza is a game and entertainment app, not a medical one. It gives no medical, diet or training advice.", "foot_privacy": "Privacy policy", "foot_support": "Support", "foot_terms": "Terms of use", "lang_label": "Language", "nav_features": "Features", "nav_hunt": "The Hunt", "nav_privacy": "Privacy", "nav_route": "Route to the goal", "title": "Ritza — what's new", "description": "The full list of additions and fixes in Ritza 0.30."}, "he": {"foot_a11y": "הצהרת נגישות", "foot_new": "מה חדש", "foot_note": "ריצה היא אפליקציית משחק ובידור ולא אפליקציה רפואית. היא אינה נותנת ייעוץ רפואי, תזונתי או ייעוץ אימונים.", "foot_privacy": "מדיניות פרטיות", "foot_support": "תמיכה", "foot_terms": "תנאי שימוש", "lang_label": "שפה", "nav_features": "מה באפליקציה", "nav_hunt": "הציד", "nav_privacy": "פרטיות", "nav_route": "מסלול אל היעד", "title": "ריצה — מה חדש", "description": "הרשימה המלאה של התוספות והתיקונים בריצה ⁨0.30⁩."}};
+const T = {"ru": {"foot_a11y": "Заявление о доступности", "foot_new": "Что нового", "foot_note": "Рица — игровое и развлекательное приложение, не медицинское. Она не даёт медицинских советов, советов о питании и тренировках.", "foot_privacy": "Политика конфиденциальности", "foot_support": "Поддержка", "foot_terms": "Условия использования", "lang_label": "Язык", "nav_features": "Возможности", "nav_hunt": "Охота", "nav_privacy": "Приватность", "nav_route": "Маршрут к цели", "title": "Рица — что нового", "description": "Полный список нового и исправлений в Рице 0.31."}, "en": {"foot_a11y": "Accessibility statement", "foot_new": "What's new", "foot_note": "Ritza is a game and entertainment app, not a medical one. It gives no medical, diet or training advice.", "foot_privacy": "Privacy policy", "foot_support": "Support", "foot_terms": "Terms of use", "lang_label": "Language", "nav_features": "Features", "nav_hunt": "The Hunt", "nav_privacy": "Privacy", "nav_route": "Route to the goal", "title": "Ritza — what's new", "description": "The full list of additions and fixes in Ritza 0.31."}, "he": {"foot_a11y": "הצהרת נגישות", "foot_new": "מה חדש", "foot_note": "ריצה היא אפליקציית משחק ובידור ולא אפליקציה רפואית. היא אינה נותנת ייעוץ רפואי, תזונתי או ייעוץ אימונים.", "foot_privacy": "מדיניות פרטיות", "foot_support": "תמיכה", "foot_terms": "תנאי שימוש", "lang_label": "שפה", "nav_features": "מה באפליקציה", "nav_hunt": "הציד", "nav_privacy": "פרטיות", "nav_route": "מסלול אל היעד", "title": "ריצה — מה חדש", "description": "הרשימה המלאה של התוספות והתיקונים בריצה ⁨0.31⁩."}};
 function apply(lang) {
   if (!T[lang]) lang = "ru";
   const d = T[lang];

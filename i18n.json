@@ -149,10 +149,325 @@
     "foot_new": "Что нового",
     "new": {
       "title": "Рица — что нового",
-      "description": "Полный список нового и исправлений в Рице 0.30.",
+      "description": "Полный список нового и исправлений в Рице 0.31.",
       "contents": "Разделы выпуска",
       "back": "К началу",
       "releases": [
+        {
+          "version": "0.31",
+          "date": "2026-11-27",
+          "date_label": "27 ноября 2026",
+          "title": "Рица 0.31 — что нового",
+          "intro": "Рица 0.31: на часах — новый «Старт» с большими карточками, тень, охота, дорожка, интервалы и новая плитка шагов; «Сегодня» на одном экране; один стиль значков и более чистая линия GPS на остановках. Здесь весь список нового, улучшений и исправлений.",
+          "categories": [
+            {
+              "id": "new",
+              "title": "Новое",
+              "groups": [
+                {
+                  "title": "Часы",
+                  "items": [
+                    {
+                      "id": "N01",
+                      "text": "«Старт» на часах — список больших карточек без кнопки «Старт»: нажимаем на карточку, и начинается отсчёт 3-2-1. Последний выбор — сверху, ниже — шаги, связь с телефоном и настройки."
+                    },
+                    {
+                      "id": "N02",
+                      "text": "Бег с тенью на часах: выбираем последнюю прогулку или последнюю пробежку. На карточке — дистанция и средний темп; если такой тренировки ещё нет, карточка бледнее и подсказывает, какую тренировку записать."
+                    },
+                    {
+                      "id": "N03",
+                      "text": "Охота на часах: выбираем Зайца или Волка, затем ходьбу или бег — и начинается отсчёт. Последний выбор подсвечен."
+                    },
+                    {
+                      "id": "N04",
+                      "text": "Дорожка на часах: ходьба или бег в зале без GPS. Дистанция считается по шагам, доступ к местоположению не нужен."
+                    },
+                    {
+                      "id": "N05",
+                      "text": "Новая страница интервалов на часах: текущий отрезок и его номер, крупно — сколько осталось, километры и пульс, следующий отрезок и кольцо с нашим мальчиком. Смена отрезка — вибрацией, без включения экрана; в конце часы сообщают, что интервалы выполнены."
+                    },
+                    {
+                      "id": "N06",
+                      "text": "Тренировка, начатая на телефоне, показывается на часах в том же режиме: интервалы, дорожка, тень или охота, в том числе когда запись продолжают часы."
+                    },
+                    {
+                      "id": "N07",
+                      "text": "Новая плитка шагов на часах: пройденные шаги крупно и голубым, сколько осталось или галочка у цели, километры, ккал и минуты, кольцо из голубого становится лаймовым. Мальчик шагает, пока мы смотрим, а у цели трижды подпрыгивает и поднимает руки."
+                    }
+                  ]
+                },
+                {
+                  "title": "Телефон",
+                  "items": [
+                    {
+                      "id": "N08",
+                      "text": "«Сегодня» помещается на один экран. Справа от колец всегда три строки — шаги, ходьба и бег, с галочкой, когда цель выполнена. Серия теперь в одном ряду с дистанцией, калориями и движением. Верх экрана не меняет высоту, и ниже ничего не прыгает."
+                    },
+                    {
+                      "id": "N09",
+                      "text": "Если найдены часы, «Сегодня» предлагает установить на них Рицу. Если карточку закрыть, подсказка покажет, где это найти потом: аватар → «Часы и пульс» → «Установи Рицу на часы»."
+                    },
+                    {
+                      "id": "N10",
+                      "text": "Нажатие на плашку соперника у края карты показывает нас обоих на 3 секунды, потом карта возвращается к нам."
+                    },
+                    {
+                      "id": "N11",
+                      "text": "Стикер для историй Instagram с фоном: фирменный фон Рицы, фото из галереи или снимок с камеры. Стикер сразу открывается в редакторе историй."
+                    },
+                    {
+                      "id": "N12",
+                      "text": "Новый телефон: после выбора языка Рица спрашивает «Был телефон с Рицей?», сама находит самую свежую копию на Google Диске и возвращает историю одним касанием. Начинаем впервые — «Начать с чистого листа»."
+                    },
+                    {
+                      "id": "N13",
+                      "text": "«Часы и пульс»: выбираем часы, браслет или нагрудный ремень — у каждого своя картинка и подсказка по модели. Рица сначала проверяет уже подключённый датчик, потом ищет рядом; наушники, колонки и машины не предлагаются."
+                    }
+                  ]
+                },
+                {
+                  "title": "Голоса",
+                  "items": [
+                    {
+                      "id": "N14",
+                      "text": "Предупреждение о высоком пульсе теперь с числом: после фразы персонажа рассказчик называет текущий пульс."
+                    },
+                    {
+                      "id": "N15",
+                      "text": "В охоте Заяц и Волк говорят, когда мы перешли с шага на бег, — как раньше говорили о переходе на шаг."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "improved",
+              "title": "Улучшено",
+              "groups": [
+                {
+                  "title": "Часы",
+                  "items": [
+                    {
+                      "id": "I01",
+                      "text": "Время тренировки на часах идёт сразу после 3-2-1, секунда за секундой, без долгой остановки на 0:00. В паузе и автопаузе время стоит, а после продолжения идёт дальше."
+                    },
+                    {
+                      "id": "I02",
+                      "text": "На часах кнопка «Назад» и свайп вправо возвращают на шаг назад на каждом экране выбора; «Назад» во время отсчёта отменяет старт."
+                    },
+                    {
+                      "id": "I03",
+                      "text": "На карточках «Старта» часов мальчик несколько секунд двигается, пока мы смотрим на экран, а потом замирает."
+                    },
+                    {
+                      "id": "I13",
+                      "text": "На часах мальчик идёт или бежит по кольцу километров, тень — по тому же кольцу, а Заяц и Волк — по дуге погони, пока мы смотрим на экран."
+                    }
+                  ]
+                },
+                {
+                  "title": "Тренировка и карта",
+                  "items": [
+                    {
+                      "id": "I04",
+                      "text": "Наша метка стоит точно в центре видимой карты во всех режимах тренировки, в 2D и 3D; раньше она была заметно ниже."
+                    },
+                    {
+                      "id": "I05",
+                      "text": "Плашка соперника стоит у самого края карты и обходит кнопки и индикаторы, не закрывая их; стрелка показывает, где соперник на самом деле, и в версии на иврите тоже."
+                    },
+                    {
+                      "id": "I06",
+                      "text": "Когда панель тренировки свёрнута, текущий интервал и оставшееся время видны над картой."
+                    },
+                    {
+                      "id": "I07",
+                      "text": "На дорожке разминка и заминка называются своими именами, а следующий отрезок показывает свои настоящие значения; если скорости не заданы — только длительность."
+                    },
+                    {
+                      "id": "I08",
+                      "text": "В охоте индикатор морковок показывает, что сейчас в корзинке, — это и уйдёт в кладовую на финише. Итог на часах показывает кладовую отдельно."
+                    },
+                    {
+                      "id": "I09",
+                      "text": "Охота называется по роли — Заяц или Волк — в «Истории», в итоге и на часах."
+                    },
+                    {
+                      "id": "I10",
+                      "text": "В роли Волка, пока GPS ещё не нашёл нас, на карте видна наша метка волка, а не пустое место."
+                    },
+                    {
+                      "id": "I11",
+                      "text": "С TalkBack плашка соперника и название тренировки — кнопки с понятными подписями."
+                    },
+                    {
+                      "id": "I14",
+                      "text": "Карта поворачивается за 1–2 секунды на углу и сразу — при развороте; на прямой стоит спокойно."
+                    },
+                    {
+                      "id": "I15",
+                      "text": "Мальчик на велосипеде на карте теперь такого же роста, как идущий мальчик."
+                    }
+                  ]
+                },
+                {
+                  "title": "Облик",
+                  "items": [
+                    {
+                      "id": "I12",
+                      "text": "Один стиль значков для всех цифр: пламя — калории, молния — серия, зелёный маршрут — километры, оранжевый секундомер — минуты, голубые следы — шаги. Так везде: «Сегодня», тренировка и итоги, карточки и стикеры, виджеты, уведомление о шагах и часы."
+                    },
+                    {
+                      "id": "I16",
+                      "text": "«Сегодня» открывается быстрее: первые цифры дня видны сразу, а шаги досчитываются на глазах."
+                    }
+                  ]
+                },
+                {
+                  "title": "Голоса",
+                  "items": [
+                    {
+                      "id": "I17",
+                      "text": "Shira, рассказчица на иврите, звучит новым голосом: все её фразы перезаписаны."
+                    },
+                    {
+                      "id": "I18",
+                      "text": "В охоте на иврите Заяц и Волк говорят о расстоянии в форме «мы», одинаково для всех."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fixes",
+              "title": "Исправлено",
+              "groups": [
+                {
+                  "title": "Исправлено",
+                  "items": [
+                    {
+                      "id": "F01",
+                      "text": "Заход в магазин стирается с линии и маршрута, в том числе после ручной паузы у остановки и если «Продолжить» нажали уже на ходу."
+                    },
+                    {
+                      "id": "F02",
+                      "text": "На остановках больше не рисуется завиток или петля, даже если GPS пропускает точки или молчит несколько секунд."
+                    },
+                    {
+                      "id": "F03",
+                      "text": "Заход стирается и на телефонах, где GPS не сообщает направление движения: возвращение узнаём только по местам."
+                    },
+                    {
+                      "id": "F04",
+                      "text": "На остановке больше нет несуществующей петли назад и лишних метров: участок, который по шагам был 121–125 м и считался как 136 м, теперь — 129 м."
+                    },
+                    {
+                      "id": "F05",
+                      "text": "При плохом GPS мальчик идёт за нами без отставания и рывков: отставание примерно вдвое меньше (6 м вместо 12,6 м), самый большой рывок — 11 м вместо 28 м, линия больше не пунктирная."
+                    },
+                    {
+                      "id": "F06",
+                      "text": "После паузы мальчик сразу появляется там, где начинается новый отрезок, а не стоит на месте и потом прыгает метров на 26."
+                    },
+                    {
+                      "id": "F07",
+                      "text": "Линия и дистанция сходятся: посчитанные метры не больше линии, а при чистом GPS линия длиннее не более чем на 1 %."
+                    },
+                    {
+                      "id": "F08",
+                      "text": "Пробежка туда и обратно через остановку считается по беговому шагу: 194–195 м из 198 м вместо 182 м."
+                    },
+                    {
+                      "id": "F09",
+                      "text": "На прогулке линия и дистанция больше не обгоняют наши шаги и скорость."
+                    },
+                    {
+                      "id": "F10",
+                      "text": "Когда снова трогаемся после остановки, линия не рвётся и около 8 м больше не теряются."
+                    },
+                    {
+                      "id": "F11",
+                      "text": "Соперник сразу оказывается на своём настоящем пути — после включения экрана, возвращения в приложение или паузы, — а не скользит напрямик через кварталы."
+                    },
+                    {
+                      "id": "F12",
+                      "text": "Соперник больше не прыгает при редком GPS и быстром темпе; отстающий соперник, дойдя до конца своего следа, идёт по нашему новому пути, а через паузу линия не рисуется."
+                    },
+                    {
+                      "id": "F13",
+                      "text": "Пульс с часов доходит до телефона чаще: раньше длинные промежутки без свежего значения занимали больше пятой части одной прогулки."
+                    },
+                    {
+                      "id": "F14",
+                      "text": "При выключенном экране часов пульс больше не перестаёт обновляться время от времени."
+                    },
+                    {
+                      "id": "F15",
+                      "text": "Пауза проходит тихо на телефоне и часах: уведомление больше не обновляется снова и снова, а при автопаузе время на часах останавливается на том же числе, что и на телефоне."
+                    },
+                    {
+                      "id": "F16",
+                      "text": "В тренировке, которую ведут часы, значок пульса на телефоне больше не пропадает на миг без значения."
+                    },
+                    {
+                      "id": "F17",
+                      "text": "Часы показывают те же километры, ккал и минуты, что и «Сегодня», включая исправленную дистанцию дорожки."
+                    },
+                    {
+                      "id": "F18",
+                      "text": "При крупном шрифте у четырёх ячеек ряда движения на «Сегодня» один размер подписей, а единицы — на своей строке."
+                    },
+                    {
+                      "id": "F19",
+                      "text": "В итоге прогулки на часах подпись среднего пульса переносится, а не обрезается."
+                    },
+                    {
+                      "id": "F20",
+                      "text": "В охоте на часах значок километров больше не касается волка."
+                    },
+                    {
+                      "id": "F21",
+                      "text": "При выборе тени на часах дистанция и темп остаются вместе на одной строке."
+                    },
+                    {
+                      "id": "F22",
+                      "text": "Карточки «Старта» на часах больше не пустеют, когда прокручиваются к краю экрана."
+                    },
+                    {
+                      "id": "F23",
+                      "text": "При крупном шрифте на часах строки «Старта» растут, подписи переносятся целыми словами и не заходят на круглый край."
+                    },
+                    {
+                      "id": "F24",
+                      "text": "Число отрыва от тени, его цвет и подпись всегда совпадают; в пределах полуметра минуса нет, и написано, что мы вровень с тенью."
+                    },
+                    {
+                      "id": "F25",
+                      "text": "Удаление тренировок из Health Connect больше не застревает на записях шагов из старых версий."
+                    },
+                    {
+                      "id": "F26",
+                      "text": "Автопауза без GPS, например в магазине: пока ходим, новая пауза не начинается, шаги на месте паузу не снимают, а медленный шаг снимает её за 5 секунд. На велосипеде тихий счётчик шагов больше не держит паузу."
+                    },
+                    {
+                      "id": "F27",
+                      "text": "При подключении браслет сохраняется, только пока от него действительно идёт пульс."
+                    },
+                    {
+                      "id": "F28",
+                      "text": "Пульс на часах не пропадает при коротких сбоях датчика и обновляется, пока мы смотрим на экран."
+                    },
+                    {
+                      "id": "F29",
+                      "text": "При шрифте 200 % названия устройств в «Часах и пульсе» больше не обрезаются."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
         {
           "version": "0.30",
           "date": "2026-10-31",
@@ -1306,10 +1621,325 @@
     "foot_new": "What's new",
     "new": {
       "title": "Ritza — what's new",
-      "description": "The full list of additions and fixes in Ritza 0.30.",
+      "description": "The full list of additions and fixes in Ritza 0.31.",
       "contents": "In this release",
       "back": "Back to top",
       "releases": [
+        {
+          "version": "0.31",
+          "date": "2026-11-27",
+          "date_label": "27 November 2026",
+          "title": "Ritza 0.31 — what’s new",
+          "intro": "Ritza 0.31: the watch gets a new Start with big cards, shadow, hunt, treadmill and intervals, and a new steps tile; Today fits one screen; one icon style; and a cleaner GPS line at stops. Here is everything new, improved and fixed.",
+          "categories": [
+            {
+              "id": "new",
+              "title": "New",
+              "groups": [
+                {
+                  "title": "Watch",
+                  "items": [
+                    {
+                      "id": "N01",
+                      "text": "The watch Start screen is a list of big cards with no Start button: tap a card and the 3-2-1 countdown begins. The last choice is on top; below are Steps, the phone link and Settings."
+                    },
+                    {
+                      "id": "N02",
+                      "text": "Race your shadow on the watch: choose your last walk or your last run. Each card shows its distance and average pace; with no such workout yet, the card is dimmed and says what to record first."
+                    },
+                    {
+                      "id": "N03",
+                      "text": "Hunt on the watch: choose Hare or Wolf, then walk or run, and the countdown starts. The last choices are highlighted."
+                    },
+                    {
+                      "id": "N04",
+                      "text": "Treadmill on the watch: walk or run indoors without GPS. Distance comes from steps, and no location access is needed."
+                    },
+                    {
+                      "id": "N05",
+                      "text": "A new interval page on the watch: the current segment and its number, big time left, kilometres and heart rate, the next segment, and a ring with our boy. Segment changes buzz without lighting up the screen, and at the end the watch says the intervals are done."
+                    },
+                    {
+                      "id": "N06",
+                      "text": "A workout started on the phone shows the same mode on the watch: intervals, treadmill, shadow or hunt, also when the watch takes over the recording."
+                    },
+                    {
+                      "id": "N07",
+                      "text": "A new Steps tile on the watch: steps done in big blue numbers, how many are left or a check at the goal, kilometres, kcal and minutes, and a ring that turns from blue to lime. Our boy walks while you look, and at the goal he jumps three times and raises his arms."
+                    }
+                  ]
+                },
+                {
+                  "title": "Phone",
+                  "items": [
+                    {
+                      "id": "N08",
+                      "text": "Today fits on one screen. Next to the rings there are always three rows — steps, walking and running — with a check when one is done. The streak now sits in one row with distance, calories and movement. The top keeps one height, so nothing below jumps."
+                    },
+                    {
+                      "id": "N09",
+                      "text": "When a watch is found, Today offers to install Ritza on it. If the card is closed, a hint shows where to find it later: your avatar → Watch & heart rate → Install Ritza on your watch."
+                    },
+                    {
+                      "id": "N10",
+                      "text": "Tap the rival plaque at the edge of the map to see both of you for 3 seconds; then the map comes back to you."
+                    },
+                    {
+                      "id": "N11",
+                      "text": "A sticker for Instagram Stories with a background: the Ritza backdrop, a photo from the gallery or a new camera shot. It opens straight in the Stories editor."
+                    },
+                    {
+                      "id": "N12",
+                      "text": "New phone: after the language, Ritza asks “Had Ritza on another phone?”, finds the newest copy on Google Drive and brings the history back in one tap. Starting out? “Start fresh”."
+                    },
+                    {
+                      "id": "N13",
+                      "text": "Watch & heart rate: pick a watch, a band or a chest strap, each with its own picture and a guide for the model. Ritza checks a sensor that is already connected first, then looks nearby; headphones, speakers and cars are not offered."
+                    }
+                  ]
+                },
+                {
+                  "title": "Voices",
+                  "items": [
+                    {
+                      "id": "N14",
+                      "text": "The high heart-rate warning now includes the number: after the character’s line, the narrator says the current heart rate."
+                    },
+                    {
+                      "id": "N15",
+                      "text": "In the hunt, the Hare and the Wolf now say when we switch from walking to running, as they already did for running to walking."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "improved",
+              "title": "Improved",
+              "groups": [
+                {
+                  "title": "Watch",
+                  "items": [
+                    {
+                      "id": "I01",
+                      "text": "The watch workout time starts right at the end of 3-2-1 and moves every second, with no long stop at 0:00. Pause and auto-pause hold the time, and it continues from there after resuming."
+                    },
+                    {
+                      "id": "I02",
+                      "text": "On the watch, the Back button and a swipe right go back one step on every choice screen; Back during the countdown cancels the start."
+                    },
+                    {
+                      "id": "I03",
+                      "text": "On the watch start cards our boy moves only while you look at the screen, for a few seconds, then stands still."
+                    },
+                    {
+                      "id": "I13",
+                      "text": "On the watch, the boy walks or runs on the km ring, the shadow runs on the same ring, and the Hare and the Wolf run on the chase arc while we look at the screen."
+                    }
+                  ]
+                },
+                {
+                  "title": "Workout and map",
+                  "items": [
+                    {
+                      "id": "I04",
+                      "text": "Your marker sits in the middle of the visible map in every workout mode, in 2D and 3D; before, it sat noticeably lower."
+                    },
+                    {
+                      "id": "I05",
+                      "text": "The rival plaque sits right at the edge of the map and moves around buttons and gauges instead of covering them; its arrow points to where the rival really is, also in Hebrew."
+                    },
+                    {
+                      "id": "I06",
+                      "text": "With the workout panel collapsed, the current interval and the time left show above the map."
+                    },
+                    {
+                      "id": "I07",
+                      "text": "Treadmill intervals name the warm-up and cool-down, and the next segment shows its real values; without set speeds it shows only the duration."
+                    },
+                    {
+                      "id": "I08",
+                      "text": "In a hunt, the carrot gauge shows what is in the basket now — what goes to the pantry at the finish. The watch summary shows the pantry separately."
+                    },
+                    {
+                      "id": "I09",
+                      "text": "Hunts are named with your role, Hare or Wolf, in History, in the summary and on the watch."
+                    },
+                    {
+                      "id": "I10",
+                      "text": "As the Wolf, before GPS has found you, the map shows your wolf marker instead of an empty spot."
+                    },
+                    {
+                      "id": "I11",
+                      "text": "With TalkBack, the rival plaque and the workout title are buttons with clear labels."
+                    },
+                    {
+                      "id": "I14",
+                      "text": "The map turns within 1–2 seconds at a corner and at once on a U-turn; on a straight it stays calm."
+                    },
+                    {
+                      "id": "I15",
+                      "text": "On the map, the boy on the bike is now as tall as the walking boy."
+                    }
+                  ]
+                },
+                {
+                  "title": "Look",
+                  "items": [
+                    {
+                      "id": "I12",
+                      "text": "One icon style for every number: a flame for calories, lightning for the streak, a green route for kilometres, an orange stopwatch for minutes and blue footprints for steps — on Today, in workouts and summaries, on cards and stickers, in widgets, the steps notification and on the watch."
+                    },
+                    {
+                      "id": "I16",
+                      "text": "Today opens faster: the day’s first numbers show at once and the steps count up."
+                    }
+                  ]
+                },
+                {
+                  "title": "Voices",
+                  "items": [
+                    {
+                      "id": "I17",
+                      "text": "Shira, the Hebrew narrator, has a new voice: every line was re-recorded."
+                    },
+                    {
+                      "id": "I18",
+                      "text": "In Hebrew hunts, the Hare and the Wolf talk about the distance in the “we” form, the same for everyone."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fixes",
+              "title": "Fixed",
+              "groups": [
+                {
+                  "title": "Fixed",
+                  "items": [
+                    {
+                      "id": "F01",
+                      "text": "A detour into a shop is erased from the line and the route also after a manual pause at the stop, and when Continue is pressed after already walking on."
+                    },
+                    {
+                      "id": "F02",
+                      "text": "No more curl or loop drawn at a stop, even when GPS skips points or goes quiet for a few seconds."
+                    },
+                    {
+                      "id": "F03",
+                      "text": "A detour is also erased on phones whose GPS gives no direction of movement: the way back is recognised from places alone."
+                    },
+                    {
+                      "id": "F04",
+                      "text": "At a stop, no phantom backwards loop and no extra metres: a stretch of 121–125 m by steps that counted as 136 m now counts 129 m."
+                    },
+                    {
+                      "id": "F05",
+                      "text": "On poor GPS our boy follows without lagging and then jumping: the lag is about half (6 m instead of 12.6 m), the biggest jump 11 m instead of 28 m, and the line is no longer dashed."
+                    },
+                    {
+                      "id": "F06",
+                      "text": "After a pause our boy appears at once where the new stretch begins, instead of standing still and then jumping about 26 m."
+                    },
+                    {
+                      "id": "F07",
+                      "text": "The line and the distance agree: the counted metres never exceed the line, and on clean GPS the line is at most 1 % longer."
+                    },
+                    {
+                      "id": "F08",
+                      "text": "Running out and back through a stop is counted with your running stride: 194–195 m of 198 m instead of 182 m."
+                    },
+                    {
+                      "id": "F09",
+                      "text": "On a walk, the line and the distance can no longer run ahead of your steps and speed."
+                    },
+                    {
+                      "id": "F10",
+                      "text": "Setting off again after a stop keeps the line whole and no longer loses about 8 m."
+                    },
+                    {
+                      "id": "F11",
+                      "text": "The rival appears at once on its real path after the screen turns on, after returning to the app or after a pause, instead of gliding across city blocks."
+                    },
+                    {
+                      "id": "F12",
+                      "text": "The rival no longer hops on sparse GPS or at a fast pace; a rival behind that reaches the end of its trail follows our new track, and no line is drawn across a pause."
+                    },
+                    {
+                      "id": "F13",
+                      "text": "Heart rate from the watch reaches the phone more often: before, long gaps without a fresh reading took over a fifth of one walk."
+                    },
+                    {
+                      "id": "F14",
+                      "text": "With the watch screen off, heart-rate updates no longer stop now and then."
+                    },
+                    {
+                      "id": "F15",
+                      "text": "Pause is quiet on the phone and the watch: the notification no longer refreshes again and again, and on auto-pause the watch time stops at the same number as the phone."
+                    },
+                    {
+                      "id": "F16",
+                      "text": "In a workout led by the watch, the heart indicator on the phone no longer drops out for a moment without a reading."
+                    },
+                    {
+                      "id": "F17",
+                      "text": "The watch shows the same kilometres, kcal and minutes as Today, including a corrected treadmill distance."
+                    },
+                    {
+                      "id": "F18",
+                      "text": "With large text, the four cells of Today's movement row share one caption size and the units sit on their own line."
+                    },
+                    {
+                      "id": "F19",
+                      "text": "On the watch walk summary, the average heart rate caption wraps instead of being cut off."
+                    },
+                    {
+                      "id": "F20",
+                      "text": "In a hunt on the watch, the kilometre icon no longer touches the wolf."
+                    },
+                    {
+                      "id": "F21",
+                      "text": "In the watch shadow choice, the distance and pace stay together on one line."
+                    },
+                    {
+                      "id": "F22",
+                      "text": "Watch start cards no longer go blank while they scroll to the edge of the screen."
+                    },
+                    {
+                      "id": "F23",
+                      "text": "With large text on the watch, start rows grow and captions wrap on whole words, away from the round edge."
+                    },
+                    {
+                      "id": "F24",
+                      "text": "The shadow gap number, its colour and its caption always agree; within half a metre there is no minus, and it says we are level with the shadow."
+                    },
+                    {
+                      "id": "F25",
+                      "text": "Deleting workouts from Health Connect no longer gets stuck on step records from older versions."
+                    },
+                    {
+                      "id": "F26",
+                      "text": "Auto-pause without GPS, for example in a shop: walking around no longer starts a new pause, steps on the spot no longer end it, and a slow walk ends it within 5 seconds. On a bike, a quiet step counter no longer holds the pause."
+                    },
+                    {
+                      "id": "F27",
+                      "text": "When pairing, a band is saved only while its heart rate is actually coming in."
+                    },
+                    {
+                      "id": "F28",
+                      "text": "The watch heart rate no longer drops out on short sensor gaps and refreshes while we look at the screen."
+                    },
+                    {
+                      "id": "F29",
+                      "text": "With 200 % text, device names in Watch & heart rate are no longer cut."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
         {
           "version": "0.30",
           "date": "2026-10-31",
@@ -2463,10 +3093,325 @@
     "foot_new": "מה חדש",
     "new": {
       "title": "ריצה — מה חדש",
-      "description": "הרשימה המלאה של התוספות והתיקונים בריצה ⁨0.30⁩.",
+      "description": "הרשימה המלאה של התוספות והתיקונים בריצה ⁨0.31⁩.",
       "contents": "בעדכון הזה",
       "back": "לראש העמוד",
       "releases": [
+        {
+          "version": "0.31",
+          "date": "2026-11-27",
+          "date_label": "⁨27⁩ בנובמבר ⁨2026⁩",
+          "title": "ריצה ⁨0.31⁩ — מה חדש",
+          "intro": "ריצה ⁨0.31⁩: בשעון — מסך התחלה חדש עם כרטיסים גדולים, צל, ציד, הליכון, אינטרוולים ואריח צעדים חדש; ״היום״ במסך אחד; סגנון סמלים אחד וקו ⁨GPS⁩ נקי יותר בעצירות. כאן כל התוספות, השיפורים והתיקונים.",
+          "categories": [
+            {
+              "id": "new",
+              "title": "חדש",
+              "groups": [
+                {
+                  "title": "שעון",
+                  "items": [
+                    {
+                      "id": "N01",
+                      "text": "מסך ההתחלה בשעון הוא רשימה של כרטיסים גדולים בלי כפתור ״התחלה״: נוגעים בכרטיס והספירה לאחור ⁨3–2–1⁩ מתחילה. הבחירה האחרונה מופיעה למעלה, ומתחתיה צעדים, החיבור לטלפון והגדרות."
+                    },
+                    {
+                      "id": "N02",
+                      "text": "מרוץ מול הצל בשעון: בוחרים את ההליכה האחרונה או את הריצה האחרונה. בכל כרטיס מופיעים המרחק והקצב הממוצע; אם עדיין אין אימון כזה, הכרטיס מעומעם ומסביר מה להקליט קודם."
+                    },
+                    {
+                      "id": "N03",
+                      "text": "ציד בשעון: בוחרים ארנב או זאב, אחר כך הליכה או ריצה, והספירה לאחור מתחילה. הבחירות האחרונות מודגשות."
+                    },
+                    {
+                      "id": "N04",
+                      "text": "הליכון בשעון: הליכה או ריצה על הליכון בלי ⁨GPS⁩. המרחק מחושב לפי הצעדים, ואין צורך בגישה למיקום."
+                    },
+                    {
+                      "id": "N05",
+                      "text": "מסך אינטרוולים חדש בשעון: המקטע הנוכחי ומספרו, הזמן שנשאר באותיות גדולות, קילומטרים ודופק, המקטע הבא וטבעת עם הילד שלנו. החלפת מקטע מורגשת ברטט בלי להדליק את המסך, ובסוף השעון מודיע שהאינטרוולים הושלמו."
+                    },
+                    {
+                      "id": "N06",
+                      "text": "אימון שהתחיל בטלפון מוצג בשעון באותו מצב: אינטרוולים, הליכון, צל או ציד, גם כשהשעון ממשיך את ההקלטה."
+                    },
+                    {
+                      "id": "N07",
+                      "text": "אריח צעדים חדש בשעון: הצעדים שנספרו בספרות גדולות בכחול, כמה נשאר או סימן וי ביעד, קילומטרים, קלוריות ודקות, וטבעת שעוברת מכחול לירוק ליים. הילד שלנו הולך כשמסתכלים, וביעד הוא קופץ שלוש פעמים ומרים ידיים."
+                    }
+                  ]
+                },
+                {
+                  "title": "טלפון",
+                  "items": [
+                    {
+                      "id": "N08",
+                      "text": "״היום״ נכנס כולו למסך אחד. ליד הטבעות תמיד יש שלוש שורות — צעדים, הליכה וריצה — עם סימן וי כשהיעד הושג. הרצף נמצא עכשיו באותה שורה עם המרחק, הקלוריות והתנועה. החלק העליון שומר על אותו גובה, ושום דבר מתחתיו לא קופץ."
+                    },
+                    {
+                      "id": "N09",
+                      "text": "כשנמצא שעון, מסך ״היום״ מציע להתקין עליו את ״ריצה״. אם סוגרים את הכרטיס, רמז מראה איפה למצוא את זה אחר כך: הדמות בפרופיל ← ״שעון ודופק״ ← ״התקנת ריצה בשעון״."
+                    },
+                    {
+                      "id": "N10",
+                      "text": "נגיעה בתווית של היריב בקצה המפה מציגה את שנינו למשך ⁨3⁩ שניות, ואז המפה חוזרת אלינו."
+                    },
+                    {
+                      "id": "N11",
+                      "text": "מדבקה לסטוריז של ⁨Instagram⁩ עם רקע: הרקע של ריצה, תמונה מהגלריה או צילום חדש מהמצלמה. היא נפתחת ישר בעורך הסטוריז."
+                    },
+                    {
+                      "id": "N12",
+                      "text": "טלפון חדש: אחרי בחירת השפה ריצה שואלת ״ריצה הייתה בטלפון אחר?״, מוצאת את הגיבוי העדכני ב־⁨Google Drive⁩ ומחזירה את ההיסטוריה בנגיעה אחת. מתחילים מאפס? ״התחלה נקייה״."
+                    },
+                    {
+                      "id": "N13",
+                      "text": "״שעון ודופק״: בוחרים שעון, צמיד או רצועת חזה — לכל אחד ציור משלו והסבר לפי הדגם. ריצה בודקת קודם חיישן שכבר מחובר ואז מחפשת בסביבה; אוזניות, רמקולים ומכוניות לא מוצעים."
+                    }
+                  ]
+                },
+                {
+                  "title": "קולות",
+                  "items": [
+                    {
+                      "id": "N14",
+                      "text": "האזהרה על דופק גבוה כוללת עכשיו את המספר: אחרי המשפט של הדמות, הקריין אומר את הדופק הנוכחי."
+                    },
+                    {
+                      "id": "N15",
+                      "text": "בציד, הארנב והזאב אומרים עכשיו כשעוברים מהליכה לריצה — כמו שכבר אמרו על המעבר להליכה."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "improved",
+              "title": "שופר",
+              "groups": [
+                {
+                  "title": "שעון",
+                  "items": [
+                    {
+                      "id": "I01",
+                      "text": "זמן האימון בשעון מתחיל לרוץ מיד בסוף ⁨3–2–1⁩ ומתקדם כל שנייה, בלי עצירה ארוכה על ⁨0:00⁩. בהשהיה ובהשהיה אוטומטית הזמן עוצר, ואחרי ההמשך הוא ממשיך מאותה נקודה."
+                    },
+                    {
+                      "id": "I02",
+                      "text": "בשעון, כפתור החזרה והחלקה ימינה חוזרים צעד אחד אחורה בכל מסך בחירה; חזרה בזמן הספירה לאחור מבטלת את ההתחלה."
+                    },
+                    {
+                      "id": "I03",
+                      "text": "בכרטיסי ההתחלה בשעון הילד שלנו זז רק כשמסתכלים על המסך, כמה שניות, ואז עומד במקום."
+                    },
+                    {
+                      "id": "I13",
+                      "text": "בשעון, הילד הולך או רץ על טבעת הקילומטרים, הצל רץ על אותה טבעת, והארנב והזאב רצים על קשת המרדף — כל עוד מסתכלים על המסך."
+                    }
+                  ]
+                },
+                {
+                  "title": "אימון ומפה",
+                  "items": [
+                    {
+                      "id": "I04",
+                      "text": "הסמן שלנו נמצא בדיוק במרכז המפה הגלויה בכל מצבי האימון, ב־⁨2D⁩ וב־⁨3D⁩; קודם הוא היה נמוך יותר."
+                    },
+                    {
+                      "id": "I05",
+                      "text": "התווית של היריב נמצאת ממש בקצה המפה ועוקפת כפתורים ומדדים בלי לכסות אותם; החץ מצביע על המקום שבו היריב נמצא באמת, גם בעברית."
+                    },
+                    {
+                      "id": "I06",
+                      "text": "כשלוח האימון מכווץ, המקטע הנוכחי והזמן שנשאר מוצגים מעל המפה."
+                    },
+                    {
+                      "id": "I07",
+                      "text": "באינטרוולים בהליכון החימום והשחרור מופיעים בשמם, והמקטע הבא מציג את הערכים האמיתיים שלו; אם לא הוגדרו מהירויות, מוצג רק משך הזמן."
+                    },
+                    {
+                      "id": "I08",
+                      "text": "בציד, מד הגזרים מראה מה יש בסל עכשיו — זה מה שיעבור למזווה בסיום. בסיכום בשעון המזווה מוצג בנפרד."
+                    },
+                    {
+                      "id": "I09",
+                      "text": "אימוני ציד נקראים לפי התפקיד, ארנב או זאב, ב״היסטוריה״, בסיכום ובשעון."
+                    },
+                    {
+                      "id": "I10",
+                      "text": "בתפקיד הזאב, לפני שה־⁨GPS⁩ מצא אותנו, במפה מופיע סמן הזאב שלנו ולא מקום ריק."
+                    },
+                    {
+                      "id": "I11",
+                      "text": "עם ⁨TalkBack⁩, התווית של היריב ושם האימון הם כפתורים עם תיאור ברור."
+                    },
+                    {
+                      "id": "I14",
+                      "text": "המפה מסתובבת תוך ⁨1–2⁩ שניות בפינה ומיד בפניית פרסה; בקו ישר היא נשארת רגועה."
+                    },
+                    {
+                      "id": "I15",
+                      "text": "במפה, הילד על האופניים גבוה עכשיו כמו הילד שהולך."
+                    }
+                  ]
+                },
+                {
+                  "title": "מראה",
+                  "items": [
+                    {
+                      "id": "I12",
+                      "text": "סגנון סמלים אחד לכל המספרים: להבה לקלוריות, ברק לרצף, מסלול ירוק לקילומטרים, שעון עצר כתום לדקות ועקבות כחולות לצעדים. כך בכל מקום: ״היום״, האימון והסיכומים, כרטיסים ומדבקות, ווידג׳טים, התראת הצעדים והשעון."
+                    },
+                    {
+                      "id": "I16",
+                      "text": "״היום״ נפתח מהר יותר: המספרים הראשונים של היום מופיעים מיד והצעדים נספרים מול העיניים."
+                    }
+                  ]
+                },
+                {
+                  "title": "קולות",
+                  "items": [
+                    {
+                      "id": "I17",
+                      "text": "לשירה, הקריינית בעברית, יש קול חדש: כל המשפטים שלה הוקלטו מחדש."
+                    },
+                    {
+                      "id": "I18",
+                      "text": "בציד בעברית, הארנב והזאב מדברים על המרחק בלשון ״אנחנו״, אותו דבר לכולם."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fixes",
+              "title": "תוקן",
+              "groups": [
+                {
+                  "title": "תוקן",
+                  "items": [
+                    {
+                      "id": "F01",
+                      "text": "הסטייה לחנות נמחקת מהקו ומהמסלול גם אחרי השהיה ידנית בעצירה, וגם כשלוחצים על ״המשך״ אחרי שכבר התרחקנו."
+                    },
+                    {
+                      "id": "F02",
+                      "text": "בעצירות כבר לא מצוירים סלסול או לולאה, גם כשה־⁨GPS⁩ מדלג על נקודות או שותק כמה שניות."
+                    },
+                    {
+                      "id": "F03",
+                      "text": "הסטייה נמחקת גם בטלפונים שה־⁨GPS⁩ שלהם לא מדווח על כיוון התנועה: את החזרה מזהים לפי המקומות בלבד."
+                    },
+                    {
+                      "id": "F04",
+                      "text": "בעצירה כבר אין לולאה אחורה שלא הייתה ואין מטרים מיותרים: קטע של ⁨121–125⁩ מ׳ לפי הצעדים, שנספר כ־⁨136⁩ מ׳, נספר עכשיו כ־⁨129⁩ מ׳."
+                    },
+                    {
+                      "id": "F05",
+                      "text": "כשקליטת ה־⁨GPS⁩ חלשה, הילד שלנו הולך אחרינו בלי לפגר ואז לקפוץ: הפיגור קטן בערך בחצי (⁨6⁩ מ׳ במקום ⁨12.6⁩ מ׳), הקפיצה הגדולה ביותר היא ⁨11⁩ מ׳ במקום ⁨28⁩ מ׳, והקו כבר לא מקווקו."
+                    },
+                    {
+                      "id": "F06",
+                      "text": "אחרי השהיה הילד שלנו מופיע מיד בתחילת הקטע החדש, במקום לעמוד במקום ואז לקפוץ כ־⁨26⁩ מ׳."
+                    },
+                    {
+                      "id": "F07",
+                      "text": "הקו והמרחק תואמים: המטרים שנספרו לא עולים על הקו, וכשה־⁨GPS⁩ נקי הקו ארוך לכל היותר ב־⁨1%⁩."
+                    },
+                    {
+                      "id": "F08",
+                      "text": "ריצה הלוך וחזור דרך עצירה נספרת לפי צעד הריצה: ⁨194–195⁩ מ׳ מתוך ⁨198⁩ מ׳ במקום ⁨182⁩ מ׳."
+                    },
+                    {
+                      "id": "F09",
+                      "text": "בהליכה הקו והמרחק כבר לא מקדימים את הצעדים ואת המהירות שלנו."
+                    },
+                    {
+                      "id": "F10",
+                      "text": "כשממשיכים ללכת אחרי עצירה, הקו נשאר רציף וכ־⁨8⁩ מ׳ כבר לא אובדים."
+                    },
+                    {
+                      "id": "F11",
+                      "text": "היריב מופיע מיד על המסלול האמיתי שלו אחרי הדלקת המסך, חזרה לאפליקציה או השהיה, במקום לגלוש ישר מעל גושי בניינים."
+                    },
+                    {
+                      "id": "F12",
+                      "text": "היריב כבר לא קופץ כשנקודות ה־⁨GPS⁩ דלילות או בקצב מהיר; יריב מאחור שמגיע לסוף העקבות שלו ממשיך במסלול החדש שלנו, ולא מצויר קו מעל השהיה."
+                    },
+                    {
+                      "id": "F13",
+                      "text": "הדופק מהשעון מגיע לטלפון לעתים קרובות יותר: קודם פערים ארוכים בלי קריאה חדשה תפסו יותר מחמישית מהליכה אחת."
+                    },
+                    {
+                      "id": "F14",
+                      "text": "כשמסך השעון כבוי, עדכוני הדופק כבר לא נעצרים מדי פעם."
+                    },
+                    {
+                      "id": "F15",
+                      "text": "ההשהיה שקטה בטלפון ובשעון: ההתראה כבר לא מתעדכנת שוב ושוב, ובהשהיה אוטומטית הזמן בשעון עוצר על אותו מספר כמו בטלפון."
+                    },
+                    {
+                      "id": "F16",
+                      "text": "באימון שהשעון מוביל, סמל הדופק בטלפון כבר לא נעלם לרגע כשאין קריאה."
+                    },
+                    {
+                      "id": "F17",
+                      "text": "השעון מציג את אותם קילומטרים, קלוריות ודקות כמו ״היום״, כולל מרחק הליכון שתוקן."
+                    },
+                    {
+                      "id": "F18",
+                      "text": "בגופן גדול, לארבעת התאים בשורת התנועה ב״היום״ יש אותו גודל כיתוב, והיחידות נמצאות בשורה משלהן."
+                    },
+                    {
+                      "id": "F19",
+                      "text": "בסיכום ההליכה בשעון, הכיתוב של הדופק הממוצע עובר לשורה הבאה במקום להיחתך."
+                    },
+                    {
+                      "id": "F20",
+                      "text": "בציד בשעון, סמל הקילומטרים כבר לא נוגע בזאב."
+                    },
+                    {
+                      "id": "F21",
+                      "text": "בבחירת הצל בשעון, המרחק והקצב נשארים יחד באותה שורה."
+                    },
+                    {
+                      "id": "F22",
+                      "text": "כרטיסי ההתחלה בשעון כבר לא מתרוקנים כשהם נגללים לקצה המסך."
+                    },
+                    {
+                      "id": "F23",
+                      "text": "בגופן גדול בשעון, שורות ההתחלה גדלות והכיתובים עוברים שורה במילים שלמות, הרחק מהקצה העגול."
+                    },
+                    {
+                      "id": "F24",
+                      "text": "מספר הפער מהצל, הצבע שלו והכיתוב תמיד תואמים; בטווח של חצי מטר אין סימן מינוס, וכתוב שאנחנו ממש לצד הצל."
+                    },
+                    {
+                      "id": "F25",
+                      "text": "מחיקת אימונים מ־⁨Health Connect⁩ כבר לא נתקעת ברשומות צעדים מגרסאות ישנות."
+                    },
+                    {
+                      "id": "F26",
+                      "text": "השהיה אוטומטית בלי ⁨GPS⁩, למשל בחנות: כשמסתובבים לא מתחילה השהיה חדשה, צעדים במקום לא מסיימים אותה, והליכה איטית מסיימת אותה תוך ⁨5⁩ שניות. באופניים, מונה צעדים שקט כבר לא מחזיק את ההשהיה."
+                    },
+                    {
+                      "id": "F27",
+                      "text": "בחיבור, צמיד נשמר רק כל עוד הדופק ממנו באמת מגיע."
+                    },
+                    {
+                      "id": "F28",
+                      "text": "הדופק בשעון כבר לא נעלם בהפסקות קצרות של החיישן ומתעדכן כל עוד מסתכלים על המסך."
+                    },
+                    {
+                      "id": "F29",
+                      "text": "בגופן ⁨200%⁩, שמות המכשירים ב״שעון ודופק״ כבר לא נחתכים."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
         {
           "version": "0.30",
           "date": "2026-10-31",
