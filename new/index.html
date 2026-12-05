@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Рица — что нового</title>
-<meta name="description" content="Полный список нового и исправлений в Рице 0.31.">
+<meta name="description" content="Полный список нового и исправлений в Рице 0.31.1.">
 <meta property="og:title" content="Рица — что нового">
-<meta property="og:description" content="Полный список нового и исправлений в Рице 0.31.">
+<meta property="og:description" content="Полный список нового и исправлений в Рице 0.31.1.">
 <meta property="og:image" content="https://ritza.app/img/chase.webp">
 <link rel="icon" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/icon-192.png">
@@ -106,17 +106,47 @@ bdi { unicode-bidi: isolate; }
 <main class="wrap release-wrap" id="top">
 <!-- New releases are prepended in i18n.json; earlier releases remain below them. -->
 <section id="ru" lang="ru" dir="ltr" data-release-language>
+<article class="release" aria-labelledby="ru-0-31-1-title">
+<p class="release-meta"><bdi dir="ltr">0.31.1-beta</bdi> · <time datetime="2026-12-05">5 декабря 2026</time></p>
+<h1 id="ru-0-31-1-title">Рица 0.31.1 — что нового</h1>
+<p class="release-intro">Рица 0.31.1: ночная копия на Google Диск больше не падает на телефонах с небольшой памятью, кнопку «Обновить» теперь видно сразу, а «Отправить отчёт» прикладывает технический журнал, чтобы мы быстрее находили и чинили ошибки.</p>
+<nav class="release-contents" aria-label="Разделы выпуска">
+<a href="#ru-0-31-1-new">Новое</a>
+<a href="#ru-0-31-1-improved">Улучшено</a>
+<a href="#ru-0-31-1-fixes">Исправлено</a>
+</nav>
+<section class="release-category" aria-labelledby="ru-0-31-1-new"><h2 id="ru-0-31-1-new">Новое</h2>
+<h3>Телефон</h3>
+<ul>
+<li data-note="N01">«Отправить отчёт» прикладывает технический журнал: как телефон и часы считали шаги, связь с часами, ошибки, разрешения и батарея. Ссылка «Что внутри» показывает точный текст, галочку можно снять. Ничего личного в журнале нет: ни имени, ни почты, ни веса, ни координат.</li>
+<li data-note="N02">Отчёт о сбое теперь показывает, где именно в программе случилась ошибка, и что происходило перед ней.</li>
+</ul>
+</section>
+<section class="release-category" aria-labelledby="ru-0-31-1-improved"><h2 id="ru-0-31-1-improved">Улучшено</h2>
+<h3>Облик</h3>
+<ul>
+<li data-note="I01">Кнопка «Обновить» на плашке обновления — заметная, в главном цвете, и в светлой, и в тёмной теме.</li>
+</ul>
+</section>
+<section class="release-category" aria-labelledby="ru-0-31-1-fixes"><h2 id="ru-0-31-1-fixes">Исправлено</h2>
+<h3>Исправлено</h3>
+<ul>
+<li data-note="F01">Ночная копия на Google Диск больше не падает на телефонах с небольшой памятью: длинные тренировки сохраняются по частям.</li>
+</ul>
+</section>
+<a class="back-top" href="#ru">К началу</a>
+</article>
 <article class="release" aria-labelledby="ru-0-31-title">
 <p class="release-meta"><bdi dir="ltr">0.31-beta</bdi> · <time datetime="2026-11-27">27 ноября 2026</time></p>
-<h1 id="ru-0-31-title">Рица 0.31 — что нового</h1>
+<h2 id="ru-0-31-title">Рица 0.31 — что нового</h2>
 <p class="release-intro">Рица 0.31: на часах — новый «Старт» с большими карточками, тень, охота, дорожка, интервалы и новая плитка шагов; «Сегодня» на одном экране; один стиль значков и более чистая линия GPS на остановках. Здесь весь список нового, улучшений и исправлений.</p>
 <nav class="release-contents" aria-label="Разделы выпуска">
 <a href="#ru-0-31-new">Новое</a>
 <a href="#ru-0-31-improved">Улучшено</a>
 <a href="#ru-0-31-fixes">Исправлено</a>
 </nav>
-<section class="release-category" aria-labelledby="ru-0-31-new"><h2 id="ru-0-31-new">Новое</h2>
-<h3>Часы</h3>
+<section class="release-category" aria-labelledby="ru-0-31-new"><h3 id="ru-0-31-new">Новое</h3>
+<h4>Часы</h4>
 <ul>
 <li data-note="N01">«Старт» на часах — список больших карточек без кнопки «Старт»: нажимаем на карточку, и начинается отсчёт 3-2-1. Последний выбор — сверху, ниже — шаги, связь с телефоном и настройки.</li>
 <li data-note="N02">Бег с тенью на часах: выбираем последнюю прогулку или последнюю пробежку. На карточке — дистанция и средний темп; если такой тренировки ещё нет, карточка бледнее и подсказывает, какую тренировку записать.</li>
@@ -126,7 +156,7 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N06">Тренировка, начатая на телефоне, показывается на часах в том же режиме: интервалы, дорожка, тень или охота, в том числе когда запись продолжают часы.</li>
 <li data-note="N07">Новая плитка шагов на часах: пройденные шаги крупно и голубым, сколько осталось или галочка у цели, километры, ккал и минуты, кольцо из голубого становится лаймовым. Мальчик шагает, пока мы смотрим, а у цели трижды подпрыгивает и поднимает руки.</li>
 </ul>
-<h3>Телефон</h3>
+<h4>Телефон</h4>
 <ul>
 <li data-note="N08">«Сегодня» помещается на один экран. Справа от колец всегда три строки — шаги, ходьба и бег, с галочкой, когда цель выполнена. Серия теперь в одном ряду с дистанцией, калориями и движением. Верх экрана не меняет высоту, и ниже ничего не прыгает.</li>
 <li data-note="N09">Если найдены часы, «Сегодня» предлагает установить на них Рицу. Если карточку закрыть, подсказка покажет, где это найти потом: аватар → «Часы и пульс» → «Установи Рицу на часы».</li>
@@ -135,21 +165,21 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N12">Новый телефон: после выбора языка Рица спрашивает «Был телефон с Рицей?», сама находит самую свежую копию на Google Диске и возвращает историю одним касанием. Начинаем впервые — «Начать с чистого листа».</li>
 <li data-note="N13">«Часы и пульс»: выбираем часы, браслет или нагрудный ремень — у каждого своя картинка и подсказка по модели. Рица сначала проверяет уже подключённый датчик, потом ищет рядом; наушники, колонки и машины не предлагаются.</li>
 </ul>
-<h3>Голоса</h3>
+<h4>Голоса</h4>
 <ul>
 <li data-note="N14">Предупреждение о высоком пульсе теперь с числом: после фразы персонажа рассказчик называет текущий пульс.</li>
 <li data-note="N15">В охоте Заяц и Волк говорят, когда мы перешли с шага на бег, — как раньше говорили о переходе на шаг.</li>
 </ul>
 </section>
-<section class="release-category" aria-labelledby="ru-0-31-improved"><h2 id="ru-0-31-improved">Улучшено</h2>
-<h3>Часы</h3>
+<section class="release-category" aria-labelledby="ru-0-31-improved"><h3 id="ru-0-31-improved">Улучшено</h3>
+<h4>Часы</h4>
 <ul>
 <li data-note="I01">Время тренировки на часах идёт сразу после 3-2-1, секунда за секундой, без долгой остановки на 0:00. В паузе и автопаузе время стоит, а после продолжения идёт дальше.</li>
 <li data-note="I02">На часах кнопка «Назад» и свайп вправо возвращают на шаг назад на каждом экране выбора; «Назад» во время отсчёта отменяет старт.</li>
 <li data-note="I03">На карточках «Старта» часов мальчик несколько секунд двигается, пока мы смотрим на экран, а потом замирает.</li>
 <li data-note="I13">На часах мальчик идёт или бежит по кольцу километров, тень — по тому же кольцу, а Заяц и Волк — по дуге погони, пока мы смотрим на экран.</li>
 </ul>
-<h3>Тренировка и карта</h3>
+<h4>Тренировка и карта</h4>
 <ul>
 <li data-note="I04">Наша метка стоит точно в центре видимой карты во всех режимах тренировки, в 2D и 3D; раньше она была заметно ниже.</li>
 <li data-note="I05">Плашка соперника стоит у самого края карты и обходит кнопки и индикаторы, не закрывая их; стрелка показывает, где соперник на самом деле, и в версии на иврите тоже.</li>
@@ -162,19 +192,19 @@ bdi { unicode-bidi: isolate; }
 <li data-note="I14">Карта поворачивается за 1–2 секунды на углу и сразу — при развороте; на прямой стоит спокойно.</li>
 <li data-note="I15">Мальчик на велосипеде на карте теперь такого же роста, как идущий мальчик.</li>
 </ul>
-<h3>Облик</h3>
+<h4>Облик</h4>
 <ul>
 <li data-note="I12">Один стиль значков для всех цифр: пламя — калории, молния — серия, зелёный маршрут — километры, оранжевый секундомер — минуты, голубые следы — шаги. Так везде: «Сегодня», тренировка и итоги, карточки и стикеры, виджеты, уведомление о шагах и часы.</li>
 <li data-note="I16">«Сегодня» открывается быстрее: первые цифры дня видны сразу, а шаги досчитываются на глазах.</li>
 </ul>
-<h3>Голоса</h3>
+<h4>Голоса</h4>
 <ul>
 <li data-note="I17">Shira, рассказчица на иврите, звучит новым голосом: все её фразы перезаписаны.</li>
 <li data-note="I18">В охоте на иврите Заяц и Волк говорят о расстоянии в форме «мы», одинаково для всех.</li>
 </ul>
 </section>
-<section class="release-category" aria-labelledby="ru-0-31-fixes"><h2 id="ru-0-31-fixes">Исправлено</h2>
-<h3>Исправлено</h3>
+<section class="release-category" aria-labelledby="ru-0-31-fixes"><h3 id="ru-0-31-fixes">Исправлено</h3>
+<h4>Исправлено</h4>
 <ul>
 <li data-note="F01">Заход в магазин стирается с линии и маршрута, в том числе после ручной паузы у остановки и если «Продолжить» нажали уже на ходу.</li>
 <li data-note="F02">На остановках больше не рисуется завиток или петля, даже если GPS пропускает точки или молчит несколько секунд.</li>
@@ -547,17 +577,47 @@ bdi { unicode-bidi: isolate; }
 </article>
 </section>
 <section id="en" lang="en" dir="ltr" data-release-language>
+<article class="release" aria-labelledby="en-0-31-1-title">
+<p class="release-meta"><bdi dir="ltr">0.31.1-beta</bdi> · <time datetime="2026-12-05">5 December 2026</time></p>
+<h1 id="en-0-31-1-title">Ritza 0.31.1 — what&#x27;s new</h1>
+<p class="release-intro">Ritza 0.31.1: the nightly Google Drive copy no longer crashes on phones with little memory, the Update button is easy to see, and Send report attaches a technical journal so we can find and fix problems faster.</p>
+<nav class="release-contents" aria-label="In this release">
+<a href="#en-0-31-1-new">New</a>
+<a href="#en-0-31-1-improved">Improved</a>
+<a href="#en-0-31-1-fixes">Fixed</a>
+</nav>
+<section class="release-category" aria-labelledby="en-0-31-1-new"><h2 id="en-0-31-1-new">New</h2>
+<h3>Phone</h3>
+<ul>
+<li data-note="N01">Send report attaches a technical journal: how the phone and the watch counted steps, the watch link, errors, permissions and battery. “What is inside” shows the exact text, and the checkbox can be cleared. Nothing personal is in it: no name, e-mail, weight or coordinates.</li>
+<li data-note="N02">A crash report now shows where in the app the error happened and what came before it.</li>
+</ul>
+</section>
+<section class="release-category" aria-labelledby="en-0-31-1-improved"><h2 id="en-0-31-1-improved">Improved</h2>
+<h3>Look</h3>
+<ul>
+<li data-note="I01">The Update button on the update banner is easy to see now, in the main colour, in light and dark themes.</li>
+</ul>
+</section>
+<section class="release-category" aria-labelledby="en-0-31-1-fixes"><h2 id="en-0-31-1-fixes">Fixed</h2>
+<h3>Fixed</h3>
+<ul>
+<li data-note="F01">The nightly Google Drive copy no longer crashes on phones with little memory: long workouts are saved piece by piece.</li>
+</ul>
+</section>
+<a class="back-top" href="#en">Back to top</a>
+</article>
 <article class="release" aria-labelledby="en-0-31-title">
 <p class="release-meta"><bdi dir="ltr">0.31-beta</bdi> · <time datetime="2026-11-27">27 November 2026</time></p>
-<h1 id="en-0-31-title">Ritza 0.31 — what’s new</h1>
+<h2 id="en-0-31-title">Ritza 0.31 — what’s new</h2>
 <p class="release-intro">Ritza 0.31: the watch gets a new Start with big cards, shadow, hunt, treadmill and intervals, and a new steps tile; Today fits one screen; one icon style; and a cleaner GPS line at stops. Here is everything new, improved and fixed.</p>
 <nav class="release-contents" aria-label="In this release">
 <a href="#en-0-31-new">New</a>
 <a href="#en-0-31-improved">Improved</a>
 <a href="#en-0-31-fixes">Fixed</a>
 </nav>
-<section class="release-category" aria-labelledby="en-0-31-new"><h2 id="en-0-31-new">New</h2>
-<h3>Watch</h3>
+<section class="release-category" aria-labelledby="en-0-31-new"><h3 id="en-0-31-new">New</h3>
+<h4>Watch</h4>
 <ul>
 <li data-note="N01">The watch Start screen is a list of big cards with no Start button: tap a card and the 3-2-1 countdown begins. The last choice is on top; below are Steps, the phone link and Settings.</li>
 <li data-note="N02">Race your shadow on the watch: choose your last walk or your last run. Each card shows its distance and average pace; with no such workout yet, the card is dimmed and says what to record first.</li>
@@ -567,7 +627,7 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N06">A workout started on the phone shows the same mode on the watch: intervals, treadmill, shadow or hunt, also when the watch takes over the recording.</li>
 <li data-note="N07">A new Steps tile on the watch: steps done in big blue numbers, how many are left or a check at the goal, kilometres, kcal and minutes, and a ring that turns from blue to lime. Our boy walks while you look, and at the goal he jumps three times and raises his arms.</li>
 </ul>
-<h3>Phone</h3>
+<h4>Phone</h4>
 <ul>
 <li data-note="N08">Today fits on one screen. Next to the rings there are always three rows — steps, walking and running — with a check when one is done. The streak now sits in one row with distance, calories and movement. The top keeps one height, so nothing below jumps.</li>
 <li data-note="N09">When a watch is found, Today offers to install Ritza on it. If the card is closed, a hint shows where to find it later: your avatar → Watch &amp; heart rate → Install Ritza on your watch.</li>
@@ -576,21 +636,21 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N12">New phone: after the language, Ritza asks “Had Ritza on another phone?”, finds the newest copy on Google Drive and brings the history back in one tap. Starting out? “Start fresh”.</li>
 <li data-note="N13">Watch &amp; heart rate: pick a watch, a band or a chest strap, each with its own picture and a guide for the model. Ritza checks a sensor that is already connected first, then looks nearby; headphones, speakers and cars are not offered.</li>
 </ul>
-<h3>Voices</h3>
+<h4>Voices</h4>
 <ul>
 <li data-note="N14">The high heart-rate warning now includes the number: after the character’s line, the narrator says the current heart rate.</li>
 <li data-note="N15">In the hunt, the Hare and the Wolf now say when we switch from walking to running, as they already did for running to walking.</li>
 </ul>
 </section>
-<section class="release-category" aria-labelledby="en-0-31-improved"><h2 id="en-0-31-improved">Improved</h2>
-<h3>Watch</h3>
+<section class="release-category" aria-labelledby="en-0-31-improved"><h3 id="en-0-31-improved">Improved</h3>
+<h4>Watch</h4>
 <ul>
 <li data-note="I01">The watch workout time starts right at the end of 3-2-1 and moves every second, with no long stop at 0:00. Pause and auto-pause hold the time, and it continues from there after resuming.</li>
 <li data-note="I02">On the watch, the Back button and a swipe right go back one step on every choice screen; Back during the countdown cancels the start.</li>
 <li data-note="I03">On the watch start cards our boy moves only while you look at the screen, for a few seconds, then stands still.</li>
 <li data-note="I13">On the watch, the boy walks or runs on the km ring, the shadow runs on the same ring, and the Hare and the Wolf run on the chase arc while we look at the screen.</li>
 </ul>
-<h3>Workout and map</h3>
+<h4>Workout and map</h4>
 <ul>
 <li data-note="I04">Your marker sits in the middle of the visible map in every workout mode, in 2D and 3D; before, it sat noticeably lower.</li>
 <li data-note="I05">The rival plaque sits right at the edge of the map and moves around buttons and gauges instead of covering them; its arrow points to where the rival really is, also in Hebrew.</li>
@@ -603,19 +663,19 @@ bdi { unicode-bidi: isolate; }
 <li data-note="I14">The map turns within 1–2 seconds at a corner and at once on a U-turn; on a straight it stays calm.</li>
 <li data-note="I15">On the map, the boy on the bike is now as tall as the walking boy.</li>
 </ul>
-<h3>Look</h3>
+<h4>Look</h4>
 <ul>
 <li data-note="I12">One icon style for every number: a flame for calories, lightning for the streak, a green route for kilometres, an orange stopwatch for minutes and blue footprints for steps — on Today, in workouts and summaries, on cards and stickers, in widgets, the steps notification and on the watch.</li>
 <li data-note="I16">Today opens faster: the day’s first numbers show at once and the steps count up.</li>
 </ul>
-<h3>Voices</h3>
+<h4>Voices</h4>
 <ul>
 <li data-note="I17">Shira, the Hebrew narrator, has a new voice: every line was re-recorded.</li>
 <li data-note="I18">In Hebrew hunts, the Hare and the Wolf talk about the distance in the “we” form, the same for everyone.</li>
 </ul>
 </section>
-<section class="release-category" aria-labelledby="en-0-31-fixes"><h2 id="en-0-31-fixes">Fixed</h2>
-<h3>Fixed</h3>
+<section class="release-category" aria-labelledby="en-0-31-fixes"><h3 id="en-0-31-fixes">Fixed</h3>
+<h4>Fixed</h4>
 <ul>
 <li data-note="F01">A detour into a shop is erased from the line and the route also after a manual pause at the stop, and when Continue is pressed after already walking on.</li>
 <li data-note="F02">No more curl or loop drawn at a stop, even when GPS skips points or goes quiet for a few seconds.</li>
@@ -988,17 +1048,47 @@ bdi { unicode-bidi: isolate; }
 </article>
 </section>
 <section id="he" lang="he" dir="rtl" data-release-language>
+<article class="release" aria-labelledby="he-0-31-1-title">
+<p class="release-meta"><bdi dir="ltr">0.31.1-beta</bdi> · <time datetime="2026-12-05">⁨5⁩ בדצמבר ⁨2026⁩</time></p>
+<h1 id="he-0-31-1-title">ריצה ⁨0.31.1⁩ — מה חדש</h1>
+<p class="release-intro">ריצה ⁨0.31.1⁩: הגיבוי הלילי ל־<bdi dir="ltr">Google Drive</bdi> כבר לא קורס בטלפונים עם מעט זיכרון, כפתור העדכון בולט יותר, ו«שליחת דוח» מצרפת יומן טכני כדי שנמצא ונתקן תקלות מהר יותר.</p>
+<nav class="release-contents" aria-label="בעדכון הזה">
+<a href="#he-0-31-1-new">חדש</a>
+<a href="#he-0-31-1-improved">שופר</a>
+<a href="#he-0-31-1-fixes">תוקן</a>
+</nav>
+<section class="release-category" aria-labelledby="he-0-31-1-new"><h2 id="he-0-31-1-new">חדש</h2>
+<h3>טלפון</h3>
+<ul>
+<li data-note="N01">«שליחת דוח» מצרפת יומן טכני: איך הטלפון והשעון ספרו צעדים, החיבור לשעון, שגיאות, הרשאות וסוללה. הקישור «מה כלול» מציג את הטקסט המדויק, ואפשר לבטל את הסימון. אין ביומן פרטים אישיים: לא שם, לא דוא״ל, לא משקל ולא קואורדינטות.</li>
+<li data-note="N02">דוח קריסה מראה עכשיו איפה בדיוק באפליקציה קרתה השגיאה ומה קרה לפניה.</li>
+</ul>
+</section>
+<section class="release-category" aria-labelledby="he-0-31-1-improved"><h2 id="he-0-31-1-improved">שופר</h2>
+<h3>מראה</h3>
+<ul>
+<li data-note="I01">כפתור העדכון בפס העדכון בולט עכשיו, בצבע הראשי, בערכת נושא בהירה וכהה.</li>
+</ul>
+</section>
+<section class="release-category" aria-labelledby="he-0-31-1-fixes"><h2 id="he-0-31-1-fixes">תוקן</h2>
+<h3>תוקן</h3>
+<ul>
+<li data-note="F01">הגיבוי הלילי ל־<bdi dir="ltr">Google Drive</bdi> כבר לא קורס בטלפונים עם מעט זיכרון: אימונים ארוכים נשמרים בחלקים.</li>
+</ul>
+</section>
+<a class="back-top" href="#he">לראש העמוד</a>
+</article>
 <article class="release" aria-labelledby="he-0-31-title">
 <p class="release-meta"><bdi dir="ltr">0.31-beta</bdi> · <time datetime="2026-11-27">⁨27⁩ בנובמבר ⁨2026⁩</time></p>
-<h1 id="he-0-31-title">ריצה ⁨0.31⁩ — מה חדש</h1>
+<h2 id="he-0-31-title">ריצה ⁨0.31⁩ — מה חדש</h2>
 <p class="release-intro">ריצה ⁨0.31⁩: בשעון — מסך התחלה חדש עם כרטיסים גדולים, צל, ציד, הליכון, אינטרוולים ואריח צעדים חדש; ״היום״ במסך אחד; סגנון סמלים אחד וקו ⁨GPS⁩ נקי יותר בעצירות. כאן כל התוספות, השיפורים והתיקונים.</p>
 <nav class="release-contents" aria-label="בעדכון הזה">
 <a href="#he-0-31-new">חדש</a>
 <a href="#he-0-31-improved">שופר</a>
 <a href="#he-0-31-fixes">תוקן</a>
 </nav>
-<section class="release-category" aria-labelledby="he-0-31-new"><h2 id="he-0-31-new">חדש</h2>
-<h3>שעון</h3>
+<section class="release-category" aria-labelledby="he-0-31-new"><h3 id="he-0-31-new">חדש</h3>
+<h4>שעון</h4>
 <ul>
 <li data-note="N01">מסך ההתחלה בשעון הוא רשימה של כרטיסים גדולים בלי כפתור ״התחלה״: נוגעים בכרטיס והספירה לאחור ⁨3–2–1⁩ מתחילה. הבחירה האחרונה מופיעה למעלה, ומתחתיה צעדים, החיבור לטלפון והגדרות.</li>
 <li data-note="N02">מרוץ מול הצל בשעון: בוחרים את ההליכה האחרונה או את הריצה האחרונה. בכל כרטיס מופיעים המרחק והקצב הממוצע; אם עדיין אין אימון כזה, הכרטיס מעומעם ומסביר מה להקליט קודם.</li>
@@ -1008,7 +1098,7 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N06">אימון שהתחיל בטלפון מוצג בשעון באותו מצב: אינטרוולים, הליכון, צל או ציד, גם כשהשעון ממשיך את ההקלטה.</li>
 <li data-note="N07">אריח צעדים חדש בשעון: הצעדים שנספרו בספרות גדולות בכחול, כמה נשאר או סימן וי ביעד, קילומטרים, קלוריות ודקות, וטבעת שעוברת מכחול לירוק ליים. הילד שלנו הולך כשמסתכלים, וביעד הוא קופץ שלוש פעמים ומרים ידיים.</li>
 </ul>
-<h3>טלפון</h3>
+<h4>טלפון</h4>
 <ul>
 <li data-note="N08">״היום״ נכנס כולו למסך אחד. ליד הטבעות תמיד יש שלוש שורות — צעדים, הליכה וריצה — עם סימן וי כשהיעד הושג. הרצף נמצא עכשיו באותה שורה עם המרחק, הקלוריות והתנועה. החלק העליון שומר על אותו גובה, ושום דבר מתחתיו לא קופץ.</li>
 <li data-note="N09">כשנמצא שעון, מסך ״היום״ מציע להתקין עליו את ״ריצה״. אם סוגרים את הכרטיס, רמז מראה איפה למצוא את זה אחר כך: הדמות בפרופיל ← ״שעון ודופק״ ← ״התקנת ריצה בשעון״.</li>
@@ -1017,21 +1107,21 @@ bdi { unicode-bidi: isolate; }
 <li data-note="N12">טלפון חדש: אחרי בחירת השפה ריצה שואלת ״ריצה הייתה בטלפון אחר?״, מוצאת את הגיבוי העדכני ב־⁨Google Drive⁩ ומחזירה את ההיסטוריה בנגיעה אחת. מתחילים מאפס? ״התחלה נקייה״.</li>
 <li data-note="N13">״שעון ודופק״: בוחרים שעון, צמיד או רצועת חזה — לכל אחד ציור משלו והסבר לפי הדגם. ריצה בודקת קודם חיישן שכבר מחובר ואז מחפשת בסביבה; אוזניות, רמקולים ומכוניות לא מוצעים.</li>
 </ul>
-<h3>קולות</h3>
+<h4>קולות</h4>
 <ul>
 <li data-note="N14">האזהרה על דופק גבוה כוללת עכשיו את המספר: אחרי המשפט של הדמות, הקריין אומר את הדופק הנוכחי.</li>
 <li data-note="N15">בציד, הארנב והזאב אומרים עכשיו כשעוברים מהליכה לריצה — כמו שכבר אמרו על המעבר להליכה.</li>
 </ul>
 </section>
-<section class="release-category" aria-labelledby="he-0-31-improved"><h2 id="he-0-31-improved">שופר</h2>
-<h3>שעון</h3>
+<section class="release-category" aria-labelledby="he-0-31-improved"><h3 id="he-0-31-improved">שופר</h3>
+<h4>שעון</h4>
 <ul>
 <li data-note="I01">זמן האימון בשעון מתחיל לרוץ מיד בסוף ⁨3–2–1⁩ ומתקדם כל שנייה, בלי עצירה ארוכה על ⁨0:00⁩. בהשהיה ובהשהיה אוטומטית הזמן עוצר, ואחרי ההמשך הוא ממשיך מאותה נקודה.</li>
 <li data-note="I02">בשעון, כפתור החזרה והחלקה ימינה חוזרים צעד אחד אחורה בכל מסך בחירה; חזרה בזמן הספירה לאחור מבטלת את ההתחלה.</li>
 <li data-note="I03">בכרטיסי ההתחלה בשעון הילד שלנו זז רק כשמסתכלים על המסך, כמה שניות, ואז עומד במקום.</li>
 <li data-note="I13">בשעון, הילד הולך או רץ על טבעת הקילומטרים, הצל רץ על אותה טבעת, והארנב והזאב רצים על קשת המרדף — כל עוד מסתכלים על המסך.</li>
 </ul>
-<h3>אימון ומפה</h3>
+<h4>אימון ומפה</h4>
 <ul>
 <li data-note="I04">הסמן שלנו נמצא בדיוק במרכז המפה הגלויה בכל מצבי האימון, ב־⁨2D⁩ וב־⁨3D⁩; קודם הוא היה נמוך יותר.</li>
 <li data-note="I05">התווית של היריב נמצאת ממש בקצה המפה ועוקפת כפתורים ומדדים בלי לכסות אותם; החץ מצביע על המקום שבו היריב נמצא באמת, גם בעברית.</li>
@@ -1044,19 +1134,19 @@ bdi { unicode-bidi: isolate; }
 <li data-note="I14">המפה מסתובבת תוך ⁨1–2⁩ שניות בפינה ומיד בפניית פרסה; בקו ישר היא נשארת רגועה.</li>
 <li data-note="I15">במפה, הילד על האופניים גבוה עכשיו כמו הילד שהולך.</li>
 </ul>
-<h3>מראה</h3>
+<h4>מראה</h4>
 <ul>
 <li data-note="I12">סגנון סמלים אחד לכל המספרים: להבה לקלוריות, ברק לרצף, מסלול ירוק לקילומטרים, שעון עצר כתום לדקות ועקבות כחולות לצעדים. כך בכל מקום: ״היום״, האימון והסיכומים, כרטיסים ומדבקות, ווידג׳טים, התראת הצעדים והשעון.</li>
 <li data-note="I16">״היום״ נפתח מהר יותר: המספרים הראשונים של היום מופיעים מיד והצעדים נספרים מול העיניים.</li>
 </ul>
-<h3>קולות</h3>
+<h4>קולות</h4>
 <ul>
 <li data-note="I17">לשירה, הקריינית בעברית, יש קול חדש: כל המשפטים שלה הוקלטו מחדש.</li>
 <li data-note="I18">בציד בעברית, הארנב והזאב מדברים על המרחק בלשון ״אנחנו״, אותו דבר לכולם.</li>
 </ul>
 </section>
-<section class="release-category" aria-labelledby="he-0-31-fixes"><h2 id="he-0-31-fixes">תוקן</h2>
-<h3>תוקן</h3>
+<section class="release-category" aria-labelledby="he-0-31-fixes"><h3 id="he-0-31-fixes">תוקן</h3>
+<h4>תוקן</h4>
 <ul>
 <li data-note="F01">הסטייה לחנות נמחקת מהקו ומהמסלול גם אחרי השהיה ידנית בעצירה, וגם כשלוחצים על ״המשך״ אחרי שכבר התרחקנו.</li>
 <li data-note="F02">בעצירות כבר לא מצוירים סלסול או לולאה, גם כשה־⁨GPS⁩ מדלג על נקודות או שותק כמה שניות.</li>
@@ -1441,7 +1531,7 @@ bdi { unicode-bidi: isolate; }
   </div>
 </footer>
 <script>
-const T = {"ru": {"foot_a11y": "Заявление о доступности", "foot_new": "Что нового", "foot_note": "Рица — игровое и развлекательное приложение, не медицинское. Она не даёт медицинских советов, советов о питании и тренировках.", "foot_privacy": "Политика конфиденциальности", "foot_support": "Поддержка", "foot_terms": "Условия использования", "lang_label": "Язык", "nav_features": "Возможности", "nav_hunt": "Охота", "nav_privacy": "Приватность", "nav_route": "Маршрут к цели", "title": "Рица — что нового", "description": "Полный список нового и исправлений в Рице 0.31."}, "en": {"foot_a11y": "Accessibility statement", "foot_new": "What's new", "foot_note": "Ritza is a game and entertainment app, not a medical one. It gives no medical, diet or training advice.", "foot_privacy": "Privacy policy", "foot_support": "Support", "foot_terms": "Terms of use", "lang_label": "Language", "nav_features": "Features", "nav_hunt": "The Hunt", "nav_privacy": "Privacy", "nav_route": "Route to the goal", "title": "Ritza — what's new", "description": "The full list of additions and fixes in Ritza 0.31."}, "he": {"foot_a11y": "הצהרת נגישות", "foot_new": "מה חדש", "foot_note": "ריצה היא אפליקציית משחק ובידור ולא אפליקציה רפואית. היא אינה נותנת ייעוץ רפואי, תזונתי או ייעוץ אימונים.", "foot_privacy": "מדיניות פרטיות", "foot_support": "תמיכה", "foot_terms": "תנאי שימוש", "lang_label": "שפה", "nav_features": "מה באפליקציה", "nav_hunt": "הציד", "nav_privacy": "פרטיות", "nav_route": "מסלול אל היעד", "title": "ריצה — מה חדש", "description": "הרשימה המלאה של התוספות והתיקונים בריצה ⁨0.31⁩."}};
+const T = {"ru": {"foot_a11y": "Заявление о доступности", "foot_new": "Что нового", "foot_note": "Рица — игровое и развлекательное приложение, не медицинское. Она не даёт медицинских советов, советов о питании и тренировках.", "foot_privacy": "Политика конфиденциальности", "foot_support": "Поддержка", "foot_terms": "Условия использования", "lang_label": "Язык", "nav_features": "Возможности", "nav_hunt": "Охота", "nav_privacy": "Приватность", "nav_route": "Маршрут к цели", "title": "Рица — что нового", "description": "Полный список нового и исправлений в Рице 0.31.1."}, "en": {"foot_a11y": "Accessibility statement", "foot_new": "What's new", "foot_note": "Ritza is a game and entertainment app, not a medical one. It gives no medical, diet or training advice.", "foot_privacy": "Privacy policy", "foot_support": "Support", "foot_terms": "Terms of use", "lang_label": "Language", "nav_features": "Features", "nav_hunt": "The Hunt", "nav_privacy": "Privacy", "nav_route": "Route to the goal", "title": "Ritza — what's new", "description": "The full list of additions and fixes in Ritza 0.31.1."}, "he": {"foot_a11y": "הצהרת נגישות", "foot_new": "מה חדש", "foot_note": "ריצה היא אפליקציית משחק ובידור ולא אפליקציה רפואית. היא אינה נותנת ייעוץ רפואי, תזונתי או ייעוץ אימונים.", "foot_privacy": "מדיניות פרטיות", "foot_support": "תמיכה", "foot_terms": "תנאי שימוש", "lang_label": "שפה", "nav_features": "מה באפליקציה", "nav_hunt": "הציד", "nav_privacy": "פרטיות", "nav_route": "מסלול אל היעד", "title": "ריצה — מה חדש", "description": "הרשימה המלאה של התוספות והתיקונים בריצה ⁨0.31.1⁩."}};
 function apply(lang) {
   if (!T[lang]) lang = "ru";
   const d = T[lang];

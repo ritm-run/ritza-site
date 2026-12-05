@@ -149,10 +149,68 @@
     "foot_new": "Что нового",
     "new": {
       "title": "Рица — что нового",
-      "description": "Полный список нового и исправлений в Рице 0.31.",
+      "description": "Полный список нового и исправлений в Рице 0.31.1.",
       "contents": "Разделы выпуска",
       "back": "К началу",
       "releases": [
+        {
+          "version": "0.31.1",
+          "date": "2026-12-05",
+          "date_label": "5 декабря 2026",
+          "title": "Рица 0.31.1 — что нового",
+          "intro": "Рица 0.31.1: ночная копия на Google Диск больше не падает на телефонах с небольшой памятью, кнопку «Обновить» теперь видно сразу, а «Отправить отчёт» прикладывает технический журнал, чтобы мы быстрее находили и чинили ошибки.",
+          "categories": [
+            {
+              "id": "new",
+              "title": "Новое",
+              "groups": [
+                {
+                  "title": "Телефон",
+                  "items": [
+                    {
+                      "id": "N01",
+                      "text": "«Отправить отчёт» прикладывает технический журнал: как телефон и часы считали шаги, связь с часами, ошибки, разрешения и батарея. Ссылка «Что внутри» показывает точный текст, галочку можно снять. Ничего личного в журнале нет: ни имени, ни почты, ни веса, ни координат."
+                    },
+                    {
+                      "id": "N02",
+                      "text": "Отчёт о сбое теперь показывает, где именно в программе случилась ошибка, и что происходило перед ней."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "improved",
+              "title": "Улучшено",
+              "groups": [
+                {
+                  "title": "Облик",
+                  "items": [
+                    {
+                      "id": "I01",
+                      "text": "Кнопка «Обновить» на плашке обновления — заметная, в главном цвете, и в светлой, и в тёмной теме."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fixes",
+              "title": "Исправлено",
+              "groups": [
+                {
+                  "title": "Исправлено",
+                  "items": [
+                    {
+                      "id": "F01",
+                      "text": "Ночная копия на Google Диск больше не падает на телефонах с небольшой памятью: длинные тренировки сохраняются по частям."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
         {
           "version": "0.31",
           "date": "2026-11-27",
@@ -1621,10 +1679,68 @@
     "foot_new": "What's new",
     "new": {
       "title": "Ritza — what's new",
-      "description": "The full list of additions and fixes in Ritza 0.31.",
+      "description": "The full list of additions and fixes in Ritza 0.31.1.",
       "contents": "In this release",
       "back": "Back to top",
       "releases": [
+        {
+          "version": "0.31.1",
+          "date": "2026-12-05",
+          "date_label": "5 December 2026",
+          "title": "Ritza 0.31.1 — what's new",
+          "intro": "Ritza 0.31.1: the nightly Google Drive copy no longer crashes on phones with little memory, the Update button is easy to see, and Send report attaches a technical journal so we can find and fix problems faster.",
+          "categories": [
+            {
+              "id": "new",
+              "title": "New",
+              "groups": [
+                {
+                  "title": "Phone",
+                  "items": [
+                    {
+                      "id": "N01",
+                      "text": "Send report attaches a technical journal: how the phone and the watch counted steps, the watch link, errors, permissions and battery. “What is inside” shows the exact text, and the checkbox can be cleared. Nothing personal is in it: no name, e-mail, weight or coordinates."
+                    },
+                    {
+                      "id": "N02",
+                      "text": "A crash report now shows where in the app the error happened and what came before it."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "improved",
+              "title": "Improved",
+              "groups": [
+                {
+                  "title": "Look",
+                  "items": [
+                    {
+                      "id": "I01",
+                      "text": "The Update button on the update banner is easy to see now, in the main colour, in light and dark themes."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fixes",
+              "title": "Fixed",
+              "groups": [
+                {
+                  "title": "Fixed",
+                  "items": [
+                    {
+                      "id": "F01",
+                      "text": "The nightly Google Drive copy no longer crashes on phones with little memory: long workouts are saved piece by piece."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
         {
           "version": "0.31",
           "date": "2026-11-27",
@@ -3093,10 +3209,68 @@
     "foot_new": "מה חדש",
     "new": {
       "title": "ריצה — מה חדש",
-      "description": "הרשימה המלאה של התוספות והתיקונים בריצה ⁨0.31⁩.",
+      "description": "הרשימה המלאה של התוספות והתיקונים בריצה ⁨0.31.1⁩.",
       "contents": "בעדכון הזה",
       "back": "לראש העמוד",
       "releases": [
+        {
+          "version": "0.31.1",
+          "date": "2026-12-05",
+          "date_label": "⁨5⁩ בדצמבר ⁨2026⁩",
+          "title": "ריצה ⁨0.31.1⁩ — מה חדש",
+          "intro": "ריצה ⁨0.31.1⁩: הגיבוי הלילי ל־Google Drive כבר לא קורס בטלפונים עם מעט זיכרון, כפתור העדכון בולט יותר, ו«שליחת דוח» מצרפת יומן טכני כדי שנמצא ונתקן תקלות מהר יותר.",
+          "categories": [
+            {
+              "id": "new",
+              "title": "חדש",
+              "groups": [
+                {
+                  "title": "טלפון",
+                  "items": [
+                    {
+                      "id": "N01",
+                      "text": "«שליחת דוח» מצרפת יומן טכני: איך הטלפון והשעון ספרו צעדים, החיבור לשעון, שגיאות, הרשאות וסוללה. הקישור «מה כלול» מציג את הטקסט המדויק, ואפשר לבטל את הסימון. אין ביומן פרטים אישיים: לא שם, לא דוא״ל, לא משקל ולא קואורדינטות."
+                    },
+                    {
+                      "id": "N02",
+                      "text": "דוח קריסה מראה עכשיו איפה בדיוק באפליקציה קרתה השגיאה ומה קרה לפניה."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "improved",
+              "title": "שופר",
+              "groups": [
+                {
+                  "title": "מראה",
+                  "items": [
+                    {
+                      "id": "I01",
+                      "text": "כפתור העדכון בפס העדכון בולט עכשיו, בצבע הראשי, בערכת נושא בהירה וכהה."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fixes",
+              "title": "תוקן",
+              "groups": [
+                {
+                  "title": "תוקן",
+                  "items": [
+                    {
+                      "id": "F01",
+                      "text": "הגיבוי הלילי ל־Google Drive כבר לא קורס בטלפונים עם מעט זיכרון: אימונים ארוכים נשמרים בחלקים."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
         {
           "version": "0.31",
           "date": "2026-11-27",
