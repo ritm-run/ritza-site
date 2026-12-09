@@ -149,10 +149,49 @@
     "foot_new": "Что нового",
     "new": {
       "title": "Рица — что нового",
-      "description": "Полный список нового и исправлений в Рице 0.31.1.",
+      "description": "Полный список нового и исправлений в Рице 0.31.2.",
       "contents": "Разделы выпуска",
       "back": "К началу",
       "releases": [
+        {
+          "version": "0.31.2",
+          "date": "2026-12-08",
+          "date_label": "8 декабря 2026",
+          "title": "Рица 0.31.2 — что нового",
+          "intro": "Рица 0.31.2: «Отправить отчёт» теперь рассказывает, как работала связь с часами, браслетом или нагрудным ремнём, — чтобы мы быстрее находили, почему не приходит пульс.",
+          "categories": [
+            {
+              "id": "improved",
+              "title": "Улучшено",
+              "groups": [
+                {
+                  "title": "Телефон",
+                  "items": [
+                    {
+                      "id": "I01",
+                      "text": "Технический журнал в отчёте стал полнее: какой датчик пульса выбран (только марка и вид, без названия самого устройства), как шло подключение, где и почему оно оборвалось, включена ли на телефоне экономия батареи. Самих значений пульса в журнале нет."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fixes",
+              "title": "Исправлено",
+              "groups": [
+                {
+                  "title": "Исправлено",
+                  "items": [
+                    {
+                      "id": "F01",
+                      "text": "Записи о шагах больше не вытесняют из отчёта тренировку и пульс."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
         {
           "version": "0.31.1",
           "date": "2026-12-05",
@@ -1679,10 +1718,49 @@
     "foot_new": "What's new",
     "new": {
       "title": "Ritza — what's new",
-      "description": "The full list of additions and fixes in Ritza 0.31.1.",
+      "description": "The full list of additions and fixes in Ritza 0.31.2.",
       "contents": "In this release",
       "back": "Back to top",
       "releases": [
+        {
+          "version": "0.31.2",
+          "date": "2026-12-08",
+          "date_label": "8 December 2026",
+          "title": "Ritza 0.31.2 — what's new",
+          "intro": "Ritza 0.31.2: Send report now tells how the link to a watch, a band or a chest strap worked, so we can find faster why a heart rate does not arrive.",
+          "categories": [
+            {
+              "id": "improved",
+              "title": "Improved",
+              "groups": [
+                {
+                  "title": "Phone",
+                  "items": [
+                    {
+                      "id": "I01",
+                      "text": "The technical journal in a report says more: which heart rate sensor is chosen (its brand and kind only, never its own name), how connecting went, where and why it stopped, and whether the phone is saving battery. The heart rate values themselves are not in the journal."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fixes",
+              "title": "Fixed",
+              "groups": [
+                {
+                  "title": "Fixed",
+                  "items": [
+                    {
+                      "id": "F01",
+                      "text": "Step records no longer push the workout and the heart rate out of a report."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
         {
           "version": "0.31.1",
           "date": "2026-12-05",
@@ -3209,10 +3287,49 @@
     "foot_new": "מה חדש",
     "new": {
       "title": "ריצה — מה חדש",
-      "description": "הרשימה המלאה של התוספות והתיקונים בריצה ⁨0.31.1⁩.",
+      "description": "הרשימה המלאה של התוספות והתיקונים בריצה ⁨0.31.2⁩.",
       "contents": "בעדכון הזה",
       "back": "לראש העמוד",
       "releases": [
+        {
+          "version": "0.31.2",
+          "date": "2026-12-08",
+          "date_label": "⁨8⁩ בדצמבר ⁨2026⁩",
+          "title": "ריצה ⁨0.31.2⁩ — מה חדש",
+          "intro": "ריצה ⁨0.31.2⁩: «שליחת דוח» מספרת עכשיו איך עבד החיבור לשעון, לצמיד או לרצועת החזה, כדי שנמצא מהר יותר למה הדופק לא מגיע.",
+          "categories": [
+            {
+              "id": "improved",
+              "title": "שופר",
+              "groups": [
+                {
+                  "title": "טלפון",
+                  "items": [
+                    {
+                      "id": "I01",
+                      "text": "היומן הטכני בדוח מפורט יותר: איזה חיישן דופק נבחר (המותג והסוג בלבד, ללא שם המכשיר עצמו), איך התבצע החיבור, איפה ולמה הוא נקטע, והאם הטלפון במצב חיסכון בסוללה. ערכי הדופק עצמם אינם ביומן."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "fixes",
+              "title": "תוקן",
+              "groups": [
+                {
+                  "title": "תוקן",
+                  "items": [
+                    {
+                      "id": "F01",
+                      "text": "רשומות הצעדים כבר לא דוחקות מהדוח את האימון ואת הדופק."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
         {
           "version": "0.31.1",
           "date": "2026-12-05",
