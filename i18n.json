@@ -154,6 +154,61 @@
       "back": "К началу",
       "releases": [
         {
+          "version": "0.32",
+          "date": "2026-12-15",
+          "date_label": "15 декабря 2026",
+          "title": "Рица 0.32 — что нового",
+          "intro": "Рица 0.32: «Твой год пока» стал аккуратнее, а у всех, кто тестирует Рицу, всё бесплатно и навсегда.",
+          "categories": [
+            {
+              "id": "new",
+              "title": "Новое",
+              "groups": [
+                {
+                  "title": "Телефон",
+                  "items": [
+                    {
+                      "id": "N01",
+                      "text": "В «Я» новая строка «Тестировщик — полная версия»: у всех, кто тестирует Рицу, всё бесплатно и навсегда."
+                    },
+                    {
+                      "id": "N02",
+                      "text": "«Мы закончили?» на улице: если 10 минут нет движения, Рица спрашивает окном, уведомлением, вибрацией и голосом. «Завершить» — тренировка сохраняется, «Продолжить» — идём дальше. Пошли дальше сами — вопрос исчезает."
+                    },
+                    {
+                      "id": "N03",
+                      "text": "Нет ответа 5 минут — тренировка завершается сама и сохраняется по момент остановки: время стояния в неё не попадает."
+                    },
+                    {
+                      "id": "N04",
+                      "text": "На дорожке Рица спрашивает раз в час, если не видит шагов. Нет ответа 5 минут — тренировка завершается сама."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "improved",
+              "title": "Улучшено",
+              "groups": [
+                {
+                  "title": "Телефон",
+                  "items": [
+                    {
+                      "id": "I01",
+                      "text": "«Твой год пока» стал аккуратнее: медали видны целиком, пустых страниц нет, вместо «активных дней» — дни тренировок."
+                    },
+                    {
+                      "id": "I02",
+                      "text": "Рица открывается быстрее: после обновления или перезагрузки телефона твои цифры видны сразу, а пересчёт идёт незаметно."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
           "version": "0.31.2",
           "date": "2026-12-08",
           "date_label": "8 декабря 2026",
@@ -1723,6 +1778,61 @@
       "back": "Back to top",
       "releases": [
         {
+          "version": "0.32",
+          "date": "2026-12-15",
+          "date_label": "15 December 2026",
+          "title": "Ritza 0.32 — what's new",
+          "intro": "Ritza 0.32: \"Your year so far\" is neater, and everyone testing Ritza keeps everything free, forever.",
+          "categories": [
+            {
+              "id": "new",
+              "title": "New",
+              "groups": [
+                {
+                  "title": "Phone",
+                  "items": [
+                    {
+                      "id": "N01",
+                      "text": "New row in Me, \"Tester — full version\": everyone testing Ritza keeps everything free, forever."
+                    },
+                    {
+                      "id": "N02",
+                      "text": "\"Are we done?\" outdoors: after 10 minutes without movement Ritza asks with a window, a notification, a vibration and a voice. Finish saves the workout, Resume keeps it going. Start moving again and the question goes away."
+                    },
+                    {
+                      "id": "N03",
+                      "text": "No answer for 5 minutes: the workout finishes by itself and is saved up to the moment we stopped, so the standing time stays out of it."
+                    },
+                    {
+                      "id": "N04",
+                      "text": "On a treadmill Ritza asks once an hour if it sees no steps. No answer for 5 minutes: the workout finishes by itself."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "improved",
+              "title": "Improved",
+              "groups": [
+                {
+                  "title": "Phone",
+                  "items": [
+                    {
+                      "id": "I01",
+                      "text": "\"Your year so far\" is neater: medals show whole, no empty pages, and workout days instead of \"active days\"."
+                    },
+                    {
+                      "id": "I02",
+                      "text": "Ritza opens faster: after an update or a phone restart your numbers show right away, and the recount runs quietly behind them."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
           "version": "0.31.2",
           "date": "2026-12-08",
           "date_label": "8 December 2026",
@@ -3291,6 +3401,61 @@
       "contents": "בעדכון הזה",
       "back": "לראש העמוד",
       "releases": [
+        {
+          "version": "0.32",
+          "date": "2026-12-15",
+          "date_label": "⁨15⁩ בדצמבר ⁨2026⁩",
+          "title": "ריצה ⁨0.32⁩ — מה חדש",
+          "intro": "ריצה ⁨0.32⁩: «השנה שלך עד עכשיו» מסודרת יותר, וכל מי שבודק את ריצה מקבל הכול בחינם, לתמיד.",
+          "categories": [
+            {
+              "id": "new",
+              "title": "חדש",
+              "groups": [
+                {
+                  "title": "טלפון",
+                  "items": [
+                    {
+                      "id": "N01",
+                      "text": "שורה חדשה ב«אני», «גרסת בטא — הגרסה המלאה»: כל מי שבודק את ריצה מקבל הכול בחינם, לתמיד."
+                    },
+                    {
+                      "id": "N02",
+                      "text": "«סיימנו?» בחוץ: אחרי ⁨10⁩ דקות בלי תנועה ריצה שואלת בחלון, בהתראה, ברטט ובקול. «סיום» שומר את האימון, «להמשיך» ממשיך אותו. חוזרים לזוז — השאלה נעלמת."
+                    },
+                    {
+                      "id": "N03",
+                      "text": "אין תשובה ⁨5⁩ דקות — האימון מסתיים מעצמו ונשמר עד רגע העצירה: זמן העמידה לא נכנס אליו."
+                    },
+                    {
+                      "id": "N04",
+                      "text": "בהליכון ריצה שואלת פעם בשעה, אם היא לא רואה צעדים. אין תשובה ⁨5⁩ דקות — האימון מסתיים מעצמו."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "improved",
+              "title": "שופר",
+              "groups": [
+                {
+                  "title": "טלפון",
+                  "items": [
+                    {
+                      "id": "I01",
+                      "text": "«השנה שלך עד עכשיו» מסודרת יותר: המדליות מוצגות במלואן, אין עמודים ריקים, ובמקום «ימים פעילים» — ימי אימון."
+                    },
+                    {
+                      "id": "I02",
+                      "text": "ריצה נפתחת מהר יותר: אחרי עדכון או הפעלה מחדש של הטלפון המספרים מופיעים מיד, והחישוב מחדש נעשה ברקע."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
         {
           "version": "0.31.2",
           "date": "2026-12-08",
